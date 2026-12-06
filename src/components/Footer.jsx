@@ -50,7 +50,7 @@ const Footer = () => {
     {
       icon: Palette,
       title: t("footer.techCategories.design"),
-      technologies: ["Figma", "Elementor", "WordPress", "Adobe XD"],
+      technologies: ["Figma", "Elementor", "WordPress"],
     },
     {
       icon: Globe,
