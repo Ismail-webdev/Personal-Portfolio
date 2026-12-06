@@ -14,11 +14,14 @@ import {
 import {
   SiTailwindcss,
   SiWoo,
+  SiShopify,
+  SiElementor,
+  SiSquarespace,
   SiFigma,
   SiNextdotjs,
   SiTypescript,
 } from "react-icons/si";
-import { Sparkles, TrendingUp } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
 const Skills = () => {
   const { t } = useTranslation();
@@ -55,6 +58,21 @@ const Skills = () => {
       name: "WooCommerce",
       color: "from-purple-500 to-purple-600",
       icon: <SiWoo />,
+    },
+    {
+      name: "Elementor",
+      color: "from-pink-600 to-rose-700",
+      icon: <SiElementor />,
+    },
+    {
+      name: "Shopify",
+      color: "from-green-600 to-green-700",
+      icon: <SiShopify />,
+    },
+    {
+      name: "Squarespace",
+      color: "from-gray-700 to-gray-800",
+      icon: <SiSquarespace />,
     },
     {
       name: "TailwindCSS",
@@ -108,113 +126,91 @@ const Skills = () => {
     },
   };
 
+  const coreSkills = skills.filter((skill) => !skill.learning);
+  const learningSkills = skills.filter((skill) => skill.learning);
+
   return (
     <section
       id="skills"
-      className="section-padding bg-white dark:bg-slate-900 relative overflow-hidden"
+      className="section-padding bg-primary-900 border-t border-primary-800"
     >
-      {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-5 dark:opacity-10">
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `radial-gradient(circle at 20% 50%, #3b82f6 0%, transparent 50%), 
-                           radial-gradient(circle at 80% 80%, #8b5cf6 0%, transparent 50%)`,
-          }}
-        />
-      </div>
-
-      <div className="container-custom relative z-10">
+      <div className="container-custom">
         <motion.div
           ref={ref}
           variants={containerVariants}
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
-          className="max-w-7xl mx-auto"
+          className="max-w-6xl mx-auto"
         >
-          <motion.div variants={itemVariants} className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white mb-6">
+          <motion.div variants={itemVariants} className="text-center mb-14">
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
               {t("skills.title")}
             </h2>
-            <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-lg text-primary-300 max-w-2xl mx-auto">
               {t("skills.subtitle")}
             </p>
+            <div className="w-24 h-1 bg-accent-600 mx-auto mt-4 rounded-full" />
           </motion.div>
 
-          <motion.div
+          {/* Skills used professionally: names always visible (no hover-only tooltips) */}
+          <motion.ul
             variants={itemVariants}
-            className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-6"
+            className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-4"
           >
-            {skills.map((skill, index) => (
-              <motion.div
+            {coreSkills.map((skill) => (
+              <motion.li
                 key={skill.name}
                 variants={itemVariants}
-                whileHover={{
-                  y: -12,
-                  scale: 1.08,
-                  rotate: [0, -5, 5, 0],
-                }}
-                whileTap={{ scale: 0.95 }}
-                className="group relative"
+                whileHover={{ y: -4 }}
+                className="flex flex-col items-center gap-3 rounded-xl border border-primary-700 bg-primary-800 p-4 sm:p-5 transition-colors duration-300 hover:border-accent-600"
               >
-                <div className="h-full bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-lg hover:shadow-2xl border border-slate-200 dark:border-slate-700 transition-all duration-300 flex items-center justify-center relative">
-                  {/* Learning Badge */}
-                  {skill.learning && (
-                    <motion.div
-                      initial={{ opacity: 0, scale: 0 }}
-                      animate={{ opacity: 1, scale: 1 }}
-                      transition={{ delay: index * 0.05 + 0.3 }}
-                      className="absolute -top-2 -right-2 bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold px-2 py-1 rounded-full shadow-lg z-10"
-                    >
-                      Learning
-                    </motion.div>
-                  )}
-
-                  <motion.div
-                    initial={{ scale: 0, rotate: -180 }}
-                    animate={
-                      isInView
-                        ? { scale: 1, rotate: 0 }
-                        : { scale: 0, rotate: -180 }
-                    }
-                    transition={{
-                      type: "spring",
-                      stiffness: 200,
-                      damping: 15,
-                      delay: index * 0.05,
-                    }}
-                    className={`p-6 rounded-2xl bg-gradient-to-br ${skill.color} text-white shadow-lg group-hover:shadow-2xl transition-all duration-300 flex items-center justify-center text-5xl relative overflow-hidden`}
-                  >
-                    {/* Animated shimmer effect */}
-                    <motion.div
-                      animate={{
-                        x: ["-200%", "200%"],
-                      }}
-                      transition={{
-                        duration: 2,
-                        repeat: Infinity,
-                        repeatDelay: 1,
-                        ease: "linear",
-                      }}
-                      className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent"
-                    />
-
-                    {/* Icon */}
-                    <span className="relative z-10">{skill.icon}</span>
-                  </motion.div>
-                </div>
-
-                {/* Tooltip on hover */}
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  whileHover={{ opacity: 1, y: 0 }}
-                  className="absolute -bottom-10 left-1/2 transform -translate-x-1/2 bg-slate-900 dark:bg-slate-700 text-white text-sm font-medium px-3 py-1.5 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none z-20"
+                <span
+                  aria-hidden="true"
+                  className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br ${skill.color} text-2xl text-white shadow-md`}
                 >
+                  {skill.icon}
+                </span>
+                <span className="text-sm font-medium text-primary-200 text-center">
                   {skill.name}
-                  <div className="absolute -top-1 left-1/2 transform -translate-x-1/2 w-2 h-2 bg-slate-900 dark:bg-slate-700 rotate-45"></div>
-                </motion.div>
-              </motion.div>
+                </span>
+              </motion.li>
             ))}
+          </motion.ul>
+
+          {/* Learning: visually separate from professional experience, on purpose */}
+          <motion.div
+            variants={itemVariants}
+            className="mt-10 rounded-2xl border border-dashed border-primary-600 bg-primary-800/40 p-6 sm:p-8 flex flex-col md:flex-row md:items-center gap-6"
+          >
+            <div className="md:flex-1">
+              <h3 className="flex items-center gap-2 text-lg font-semibold text-white">
+                <Sparkles
+                  size={18}
+                  className="text-accent-400"
+                  aria-hidden="true"
+                />
+                {t("skills.alwaysLearningTitle")}
+              </h3>
+              <p className="mt-2 text-primary-300 leading-relaxed">
+                {t("skills.alwaysLearningText")}
+              </p>
+            </div>
+            <ul className="flex flex-wrap gap-3">
+              {learningSkills.map((skill) => (
+                <li
+                  key={skill.name}
+                  className="flex items-center gap-2 rounded-lg border border-primary-600 px-3 py-2 text-sm text-primary-200"
+                >
+                  <span aria-hidden="true" className="text-lg">
+                    {skill.icon}
+                  </span>
+                  {skill.name}
+                  <span className="text-xs text-accent-400">
+                    {t("skills.learning")}
+                  </span>
+                </li>
+              ))}
+            </ul>
           </motion.div>
         </motion.div>
       </div>

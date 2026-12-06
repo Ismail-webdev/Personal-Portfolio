@@ -2,7 +2,14 @@ import React, { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { Mail, MapPin, Send, CheckCircle, AlertCircle } from "lucide-react";
+import {
+  Mail,
+  MapPin,
+  Send,
+  CheckCircle,
+  AlertCircle,
+  Linkedin,
+} from "lucide-react";
 
 // NEW imports
 import { useForm } from "react-hook-form";
@@ -53,7 +60,7 @@ const Contact = () => {
           message: t("contact.form.error"),
         });
       }
-    } catch (err) {
+    } catch {
       setFormStatus({
         type: "error",
         message: t("contact.form.error"),
@@ -88,6 +95,12 @@ const Contact = () => {
       label: t("contact.info.emailLabel"),
       value: "ismailali.webdev@gmail.com",
       href: "mailto:ismailali.webdev@gmail.com",
+    },
+    {
+      icon: Linkedin,
+      label: "LinkedIn",
+      value: "linkedin.com/in/ismailali082",
+      href: "https://linkedin.com/in/ismailali082",
     },
     {
       icon: MapPin,
@@ -129,9 +142,9 @@ const Contact = () => {
               </div>
 
               <div className="space-y-6">
-                {contactInfo.map((info, index) => (
+                {contactInfo.map((info) => (
                   <motion.div
-                    key={index}
+                    key={info.label}
                     whileHover={{ x: 5 }}
                     className="flex items-start gap-4 p-4 bg-primary-900 rounded-lg border border-primary-700 hover:border-accent-600 transition-all duration-300"
                   >
@@ -159,21 +172,40 @@ const Contact = () => {
             </motion.div>
 
             {/* Contact Form */}
-            <motion.div variants={itemVariants}>
-              <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
+            <motion.div
+              variants={itemVariants}
+              className="bg-primary-900/60 border border-primary-700 rounded-2xl p-6 sm:p-8 shadow-xl"
+            >
+              <form
+                onSubmit={handleSubmit(onSubmit)}
+                noValidate
+                className="space-y-6"
+              >
                 {/* Name */}
                 <div>
-                  <label className="block text-white font-medium mb-2">
+                  <label
+                    htmlFor="contact-name"
+                    className="block text-white font-medium mb-2"
+                  >
                     {t("contact.form.name")}
                   </label>
                   <input
                     type="text"
+                    id="contact-name"
                     {...register("name")}
-                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-600 transition-colors duration-300"
+                    aria-invalid={errors.name ? "true" : "false"}
+                    aria-describedby={
+                      errors.name ? "contact-name-error" : undefined
+                    }
+                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-500 focus:ring-2 focus:ring-accent-500/30 aria-[invalid=true]:border-red-500 transition-colors duration-300"
                     placeholder={t("contact.form.namePlaceholder")}
                   />
                   {errors.name && (
-                    <p className="text-red-400 text-sm mt-1">
+                    <p
+                      id="contact-name-error"
+                      role="alert"
+                      className="text-red-400 text-sm mt-1"
+                    >
                       {errors.name.message}
                     </p>
                   )}
@@ -181,17 +213,29 @@ const Contact = () => {
 
                 {/* Email */}
                 <div>
-                  <label className="block text-white font-medium mb-2">
+                  <label
+                    htmlFor="contact-email"
+                    className="block text-white font-medium mb-2"
+                  >
                     {t("contact.form.email")}
                   </label>
                   <input
                     type="email"
+                    id="contact-email"
                     {...register("email")}
-                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-600 transition-colors duration-300"
+                    aria-invalid={errors.email ? "true" : "false"}
+                    aria-describedby={
+                      errors.email ? "contact-email-error" : undefined
+                    }
+                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-500 focus:ring-2 focus:ring-accent-500/30 aria-[invalid=true]:border-red-500 transition-colors duration-300"
                     placeholder={t("contact.form.emailPlaceholder")}
                   />
                   {errors.email && (
-                    <p className="text-red-400 text-sm mt-1">
+                    <p
+                      id="contact-email-error"
+                      role="alert"
+                      className="text-red-400 text-sm mt-1"
+                    >
                       {errors.email.message}
                     </p>
                   )}
@@ -199,38 +243,68 @@ const Contact = () => {
 
                 {/* Subject */}
                 <div>
-                  <label className="block text-white font-medium mb-2">
+                  <label
+                    htmlFor="contact-subject"
+                    className="block text-white font-medium mb-2"
+                  >
                     {t("contact.form.subject")}
                   </label>
                   <input
                     type="text"
+                    id="contact-subject"
                     {...register("subject")}
-                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-600 transition-colors duration-300"
+                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-500 focus:ring-2 focus:ring-accent-500/30 aria-[invalid=true]:border-red-500 transition-colors duration-300"
                     placeholder={t("contact.form.subjectPlaceholder")}
                   />
                 </div>
 
                 {/* Message */}
                 <div>
-                  <label className="block text-white font-medium mb-2">
+                  <label
+                    htmlFor="contact-message"
+                    className="block text-white font-medium mb-2"
+                  >
                     {t("contact.form.message")}
                   </label>
                   <textarea
                     rows={6}
+                    id="contact-message"
                     {...register("message")}
-                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-600 transition-colors duration-300 resize-none"
+                    aria-invalid={errors.message ? "true" : "false"}
+                    aria-describedby={
+                      errors.message ? "contact-message-error" : undefined
+                    }
+                    className="w-full px-4 py-3 bg-primary-900 border border-primary-700 rounded-lg text-white placeholder-primary-400 focus:outline-none focus:border-accent-500 focus:ring-2 focus:ring-accent-500/30 aria-[invalid=true]:border-red-500 transition-colors duration-300 resize-none"
                     placeholder={t("contact.form.messagePlaceholder")}
                   />
                   {errors.message && (
-                    <p className="text-red-400 text-sm mt-1">
+                    <p
+                      id="contact-message-error"
+                      role="alert"
+                      className="text-red-400 text-sm mt-1"
+                    >
                       {errors.message.message}
                     </p>
                   )}
                 </div>
 
+                {/* Honeypot: hidden from people and screen readers, catches spam bots */}
+                <div aria-hidden="true" className="sr-only">
+                  <label>
+                    Website
+                    <input
+                      type="text"
+                      tabIndex={-1}
+                      autoComplete="off"
+                      {...register("website")}
+                    />
+                  </label>
+                </div>
+
                 {/* Success / Error Box */}
                 {formStatus.message && (
                   <motion.div
+                    role="status"
                     initial={{ opacity: 0, y: -10 }}
                     animate={{ opacity: 1, y: 0 }}
                     className={`flex items-center gap-2 p-4 rounded-lg ${
@@ -254,7 +328,7 @@ const Contact = () => {
                   disabled={isSubmitting}
                   whileHover={{ scale: 1.02 }}
                   whileTap={{ scale: 0.98 }}
-                  className="w-full btn-primary flex items-center justify-center gap-2 text-lg"
+                  className="w-full btn-primary flex items-center justify-center gap-2 text-lg disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                   <Send size={20} />
                   {isSubmitting

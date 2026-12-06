@@ -9,6 +9,6 @@ export const contactSchema = yup.object().shape({
   subject: yup.string().nullable(),
   message: yup
     .string()
-    .min(2, "Message must be at least 10 characters")
+    .min(10, "Message must be at least 10 characters")
     .required("Message is required"),
 });

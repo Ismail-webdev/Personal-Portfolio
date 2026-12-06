@@ -4,43 +4,34 @@ import { useTranslation } from "react-i18next";
 import { Globe } from "lucide-react";
 
 const LanguageSwitcher = () => {
-  const { i18n } = useTranslation();
-  const [isMobileView, setIsMobileView] = useState(false);
+  const { t, i18n } = useTranslation();
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
   const languages = [
-    { code: "en", name: "English", flag: "🇺🇸" },
-    { code: "de", name: "Deutsch", flag: "🇩🇪" },
-    { code: "ar", name: "العربية", flag: "🇸🇦" },
-    { code: "fr", name: "Français", flag: "🇫🇷" },
-    { code: "es", name: "Español", flag: "🇪🇸" },
+    { code: "en", name: "English" },
+    { code: "de", name: "Deutsch" },
+    { code: "ar", name: "العربية" },
+    { code: "fr", name: "Français" },
+    { code: "es", name: "Español" },
   ];
 
   const currentLanguage =
-    languages.find((lang) => lang.code === i18n.language) || languages[0];
+    languages.find((lang) => i18n.language?.startsWith(lang.code)) ||
+    languages[0];
 
-  // Detect screen size
-  useEffect(() => {
-    const handleResize = () => setIsMobileView(window.innerWidth < 1024);
-    handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
-
-  // Change language
+  // Change language (App.jsx updates <html lang> and dir for every language)
   const handleLanguageChange = (langCode) => {
     i18n.changeLanguage(langCode);
-
-    if (langCode === "ar") {
-      document.documentElement.setAttribute("dir", "rtl");
-      document.documentElement.setAttribute("lang", "ar");
-    } else {
-      document.documentElement.setAttribute("dir", "ltr");
-      document.documentElement.setAttribute("lang", "en");
-    }
-
     setIsDropdownOpen(false);
   };
+
+  // Escape closes the dropdown
+  useEffect(() => {
+    if (!isDropdownOpen) return;
+    const handleKey = (e) => e.key === "Escape" && setIsDropdownOpen(false);
+    document.addEventListener("keydown", handleKey);
+    return () => document.removeEventListener("keydown", handleKey);
+  }, [isDropdownOpen]);
 
   // Close dropdown when clicking outside
   useEffect(() => {
@@ -57,11 +48,17 @@ const LanguageSwitcher = () => {
       <motion.button
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
+        type="button"
         onClick={() => setIsDropdownOpen((prev) => !prev)}
+        aria-label={`${t("nav.changeLanguage")}: ${currentLanguage.name}`}
+        aria-expanded={isDropdownOpen}
+        aria-haspopup="true"
         className="flex items-center space-x-2 p-2 rounded-lg bg-primary-800 text-primary-300 hover:bg-accent-600 hover:text-white transition-colors duration-300"
       >
-        <Globe size={18} />
-        <span className="text-sm font-medium">{currentLanguage.flag}</span>
+        <Globe size={18} aria-hidden="true" />
+        <span className="text-sm font-semibold uppercase" aria-hidden="true">
+          {currentLanguage.code}
+        </span>
       </motion.button>
 
       {/* Dropdown */}
@@ -78,6 +75,11 @@ const LanguageSwitcher = () => {
                 <motion.button
                   key={language.code}
                   whileHover={{ backgroundColor: "rgba(139, 92, 246, 0.1)" }}
+                  type="button"
+                  lang={language.code}
+                  aria-current={
+                    i18n.language === language.code ? "true" : undefined
+                  }
                   onClick={() => handleLanguageChange(language.code)}
                   className={`w-full flex items-center space-x-3 px-4 py-2 text-sm transition-colors duration-200 ${
                     i18n.language === language.code
@@ -85,7 +87,9 @@ const LanguageSwitcher = () => {
                       : "text-primary-300 hover:text-white"
                   }`}
                 >
-                  <span className="text-lg">{language.flag}</span>
+                  <span className="w-6 text-xs font-semibold uppercase text-primary-400">
+                    {language.code}
+                  </span>
                   <span className="font-medium">{language.name}</span>
                   {i18n.language === language.code && (
                     <motion.div

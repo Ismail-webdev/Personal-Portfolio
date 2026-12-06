@@ -75,16 +75,27 @@ const Header = () => {
           <div className="flex items-center space-x-4">
             <LanguageSwitcher />
             <button
+              type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-expanded={isMobileMenuOpen}
+              aria-controls="mobile-menu"
+              aria-label={isMobileMenuOpen ? t("nav.closeMenu") : t("nav.openMenu")}
               className="lg:hidden p-2 rounded-lg bg-primary-800 text-primary-300"
             >
-              {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+              {isMobileMenuOpen ? (
+                <X size={20} aria-hidden="true" />
+              ) : (
+                <Menu size={20} aria-hidden="true" />
+              )}
             </button>
           </div>
         </div>
 
         {/* Mobile Navigation */}
         <motion.div
+          id="mobile-menu"
+          // inert: when the menu is closed its links can't be reached with Tab or screen readers
+          inert={!isMobileMenuOpen}
           initial={false}
           animate={{
             height: isMobileMenuOpen ? "auto" : 0,
@@ -100,7 +111,7 @@ const Header = () => {
                 onClick={() => scrollToSection(item.href)}
                 className={` ${
                   i18n.language === "ar" ? "text-right " : "text-left "
-                }block w-full  px-4 py-2 text-white hover:bg-accent-200 rounded-lg transition-colors duration-300`}
+                }block w-full  px-4 py-2 text-white hover:bg-primary-800 rounded-lg transition-colors duration-300`}
               >
                 {item.name}
               </button>

@@ -23,7 +23,13 @@ export default defineConfig([
       },
     },
     rules: {
-      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      // `motion` is used as <motion.div>; core ESLint doesn't track JSX member usage, so allow it explicitly
+      'no-unused-vars': ['error', { varsIgnorePattern: '^([A-Z_]|motion$)' }],
     },
+  },
+  {
+    // Vercel serverless functions run on Node.js, not in the browser
+    files: ['api/**/*.js'],
+    languageOptions: { globals: globals.node },
   },
 ])

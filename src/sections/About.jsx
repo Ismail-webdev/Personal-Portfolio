@@ -36,25 +36,25 @@ const About = () => {
       icon: GraduationCap,
       label: t("about.stats.education"),
       value: "M.Sc. IT",
-      color: "text-blue-400",
+      color: "text-accent-400",
     },
     {
       icon: Code,
       label: t("about.stats.experience"),
-      value: "1+ Year",
-      color: "text-green-400",
+      value: t("about.stats.experienceValue"),
+      color: "text-accent-400",
     },
     {
       icon: Globe,
       label: t("about.stats.goal"),
       value: t("about.stats.goalValue"),
-      color: "text-purple-400",
+      color: "text-accent-400",
     },
     {
       icon: Award,
       label: t("about.stats.projects"),
-      value: "10+",
-      color: "text-orange-400",
+      value: t("about.stats.projectsValue"),
+      color: "text-accent-400",
     },
   ];
   return (
@@ -93,13 +93,14 @@ const About = () => {
                 variants={itemVariants}
                 className="grid grid-cols-2 gap-6 mt-8"
               >
-                {stats.map((stat, index) => (
+                {stats.map((stat) => (
                   <motion.div
                     key={stat.label}
                     whileHover={{ scale: 1.05 }}
-                    className="text-center p-4 bg-primary-800 rounded-lg"
+                    className="text-center p-4 bg-primary-800 rounded-xl border border-primary-700"
                   >
                     <stat.icon
+                      aria-hidden="true"
                       className={`w-8 h-8 mx-auto mb-2 ${stat.color}`}
                     />
                     <div className="text-2xl font-bold text-white">
@@ -133,22 +134,15 @@ const About = () => {
                       />
                     </div>
 
-                    <h2 className="text-2xl font-semibold  text-accent-600 mb-1">
+                    <p className="text-2xl font-semibold text-accent-400 mb-1">
                       Ismail Ali
-                    </h2>
-                    <h3 className="text-xl font-semibold text-slate-200 mb-2">
-                      {t("about.profileCard.role")}
-                    </h3>
-                    <p className="text-sm text-slate-400 mb-4">
-                      React • WordPress • TailwindCSS
                     </p>
-
-                    {/* Dots */}
-                    <div className="flex gap-2">
-                      <div className="w-2 h-2 bg-green-500 rounded-full"></div>
-                      <div className="w-2 h-2 bg-yellow-500 rounded-full"></div>
-                      <div className="w-2 h-2 bg-red-500 rounded-full"></div>
-                    </div>
+                    <p className="text-xl font-semibold text-slate-200 mb-2">
+                      {t("about.profileCard.role")}
+                    </p>
+                    <p className="text-sm text-slate-400 mb-4">
+                      {t("about.profileCard.stack")}
+                    </p>
                   </div>
                 </div>
               </div>

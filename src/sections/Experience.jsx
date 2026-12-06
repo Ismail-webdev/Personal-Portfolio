@@ -10,18 +10,27 @@ const Experience = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
+  // Titles and dates match official experience letters.
   const experiences = [
     {
       title: t("experience.items.exp1.title"),
-      company: "Appiesoft Web Solutions", // Company name - not translated
+      company: "SNM Web", // Company name - not translated
       location: t("experience.items.exp1.location"),
       period: t("experience.items.exp1.period"),
       description: t("experience.items.exp1.description"),
-      responsibilities: [
-        t("experience.items.exp1.responsibility1"),
-        t("experience.items.exp1.responsibility2"),
-        t("experience.items.exp1.responsibility3"),
-      ],
+      responsibilities: [1, 2, 3, 4].map((n) =>
+        t(`experience.items.exp1.responsibility${n}`),
+      ),
+    },
+    {
+      title: t("experience.items.exp2.title"),
+      company: "Appiesoft Web Solutions Pvt Ltd",
+      location: t("experience.items.exp2.location"),
+      period: t("experience.items.exp2.period"),
+      description: t("experience.items.exp2.description"),
+      responsibilities: [1, 2, 3, 4, 5].map((n) =>
+        t(`experience.items.exp2.responsibility${n}`),
+      ),
     },
   ];
 
@@ -73,9 +82,9 @@ const Experience = () => {
             <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-primary-700 hidden md:block" />
 
             <div className="space-y-12">
-              {experiences.map((exp, index) => (
+              {experiences.map((exp) => (
                 <motion.div
-                  key={index}
+                  key={exp.company}
                   variants={itemVariants}
                   className="relative pl-0 md:pl-20"
                 >
@@ -137,4 +146,3 @@ const Experience = () => {
 };
 
 export default Experience;
-

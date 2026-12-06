@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 @theme {
+  /* Inter, self-hosted via @fontsource-variable/inter */
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
   /* Primary colors */
   --color-primary-50: #f8fafc;
   --color-primary-100: #f1f5f9;
@@ -55,7 +58,7 @@
   }
 
   .btn-secondary {
-    @apply border-2 border-accent-600 text-accent-600 
+    @apply border-2 border-accent-500 text-accent-300 
       hover:bg-accent-600 hover:text-white 
       px-6 py-3 rounded-lg font-medium 
       transition-transform duration-300 

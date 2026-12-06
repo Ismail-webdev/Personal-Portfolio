@@ -1,7 +1,11 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { Download, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
+
+// TODO: put your CV in /public (e.g. /public/Ismail-Ali-CV.pdf) and set the path here.
+// While this is empty, the Download CV button stays hidden.
+const CV_URL = "";
 
 const Hero = () => {
   const { t } = useTranslation();
@@ -10,158 +14,187 @@ const Hero = () => {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: {
-        staggerChildren: 0.3,
-        delayChildren: 0.2,
-      },
+      transition: { staggerChildren: 0.12, delayChildren: 0.1 },
     },
   };
 
   const itemVariants = {
-    hidden: { y: 30, opacity: 0 },
+    hidden: { y: 20, opacity: 0 },
     visible: {
       y: 0,
       opacity: 1,
-      transition: {
-        duration: 0.6,
-        ease: "easeOut",
-      },
+      transition: { duration: 0.6, ease: "easeOut" },
     },
   };
 
-  const handleHireMe = () => {
-    window.location.href =
-      "mailto:ismailali.webdev@gmail.com?subject=Hire Ismail Ali - Frontend Developer";
-  };
+  const highlights = [
+    {
+      value: t("about.stats.experienceValue"),
+      label: t("about.stats.experience"),
+    },
+    { value: t("about.stats.projectsValue"), label: t("about.stats.projects") },
+    { value: "M.Sc. IT", label: t("about.stats.education") },
+  ];
+
+  const socials = [
+    { href: "https://github.com/Ismail-webdev", label: "GitHub", icon: Github },
+    {
+      href: "https://linkedin.com/in/ismailali082",
+      label: "LinkedIn",
+      icon: Linkedin,
+    },
+    { href: "mailto:ismailali.webdev@gmail.com", label: "Email", icon: Mail },
+  ];
+
   return (
     <section
       id="home"
-      className="min-h-screen flex items-center justify-center relative overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden"
     >
-      {/* background elements */}
-      {/* floating element */}
-      <div className="absolute top-20 left-10 w-20 h-20 bg-accent-800 rounded-full opacity-20 animate-bounce-slow"></div>
+      {/* Background: soft glow + faint grid, static (no bouncing shapes) */}
       <div
-        className="absolute bottom-20 right-10 w-32 h-32 bg-primary-700 rounded-full opacity-20 animate-bounce-slow"
-        style={{ animationDelay: "1s" }}
+        aria-hidden="true"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_0%,rgba(192,38,211,0.18),transparent_70%)]"
       />
-      <div className="relative inset-0 from-accent-900/20 to-primary-900/20">
-        <div
-          className="absolute top-1/2 left-1/4 w-16 h-16 bg-accent-700 rounded-full opacity-30 animate-bounce-slow"
-          style={{ animationDelay: "2s" }}
-        />
-        <div className="container-custom relative z-10">
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            animate="visible"
-            className="text-center max-w-4xl mx-auto py-20 px-5 md:px-0"
-          >
-            {/* Greeting */}
-            <motion.div variants={itemVariants} className="mb-4">
-              <span className="text-accent-400 font-medium text-lg">
-                {t("hero.greeting")}
-              </span>
-            </motion.div>
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 opacity-[0.07] [background-image:linear-gradient(to_right,#94a3b8_1px,transparent_1px),linear-gradient(to_bottom,#94a3b8_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_40%,black,transparent)]"
+      />
 
-            {/* Intro */}
-            <motion.h1
-              variants={itemVariants}
-              className="text-5xl md:text-7xl font-bold text-white mb-6"
-            >
-              Ismail Ali
-            </motion.h1>
-
-            {/* Role */}
-            <motion.div variants={itemVariants} className="mb-6">
-              <h2 className="text-2xl md:text-3xl text-primary-300 font-medium">
-                {t("hero.role")}
-              </h2>
-            </motion.div>
-
-            {/* Tagline */}
-            <motion.p
-              variants={itemVariants}
-              className="text-lg md:text-xl text-primary-400 mb-8 max-w-1xl mx-auto leading-relaxed"
-            >
-              {t("hero.tagline")}
-            </motion.p>
-
-            {/* cta btns */}
-            <motion.div
-              variants={itemVariants}
-              className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12"
-            >
-              <motion.button
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                onClick={handleHireMe}
-                aria-label="Send me an email"
-                className="btn-primary text-lg px-8 py-4"
-              >
-                <Mail className="inline-block mr-2" size={20} />
-                {t("hero.hireMe")}
-              </motion.button>
-              <motion.button
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="btn-secondary text-lg px-8 py-4"
-              >
-                <Download className="inline-block mr-2" size={20} />
-                {t("hero.downloadCV")}
-              </motion.button>
-            </motion.div>
-
-            {/* Social links */}
-            <motion.div
-              variants={itemVariants}
-              className="flex justify-center space-x-6"
-            >
-              <motion.a
-                whileHover={{ scale: 1.2, rotate: 5 }}
-                whileTap={{ scale: 0.9 }}
-                href="https://github.com/Ismail-webdev"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Visit Ismail's GitHub profile"
-                className="p-3 bg-primary-800 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-primary-300 hover:text-accent-400"
-              >
-                <Github size={24} />
-              </motion.a>
-              <motion.a
-                whileHover={{ scale: 1.2, rotate: -5 }}
-                whileTap={{ scale: 0.9 }}
-                aria-label="Visit Ismail's Linkedin profile"
-                href="https://linkedin.com/in/ismailali082"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-3 bg-primary-800 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-primary-300 hover:text-accent-400"
-              >
-                <Linkedin size={24} />
-              </motion.a>
-            </motion.div>
-          </motion.div>
-        </div>
-      </div>
-      {/* Scroll Indicator */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 1.5, duration: 0.6 }}
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
-      >
+      <div className="container-custom relative z-10 w-full">
         <motion.div
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-          className="w-6 h-10 border-2 border-primary-600 rounded-full flex justify-center"
+          variants={containerVariants}
+          initial="hidden"
+          animate="visible"
+          className="text-center max-w-4xl mx-auto pt-32 pb-24 px-5"
         >
+          {/* Availability pill */}
+          <motion.p
+            variants={itemVariants}
+            className="inline-flex items-center gap-2 rounded-full border border-primary-700 bg-primary-800/70 px-4 py-1.5 text-sm text-primary-300 mb-8"
+          >
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-60 motion-safe:animate-ping" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-green-400" />
+            </span>
+            {t("hero.availability")}
+          </motion.p>
+
+          <motion.p
+            variants={itemVariants}
+            className="text-accent-400 font-medium text-lg mb-3"
+          >
+            {t("hero.greeting")}
+          </motion.p>
+
+          <motion.h1
+            variants={itemVariants}
+            className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-5"
+          >
+            Ismail Ali
+          </motion.h1>
+
+          <motion.p
+            variants={itemVariants}
+            className="text-xl sm:text-2xl md:text-3xl font-medium bg-gradient-to-r from-accent-300 to-primary-200 bg-clip-text text-transparent mb-6"
+          >
+            {t("hero.role")}
+          </motion.p>
+
+          <motion.p
+            variants={itemVariants}
+            className="text-lg md:text-xl text-primary-300 max-w-2xl mx-auto leading-relaxed mb-10"
+          >
+            {t("hero.tagline")}
+          </motion.p>
+
+          {/* CTAs */}
           <motion.div
-            animate={{ y: [0, 12, 0] }}
-            transition={{ duration: 2, repeat: Infinity }}
-            className="w-1 h-3 bg-primary-600 rounded-full mt-2"
-          />
+            variants={itemVariants}
+            className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-14"
+          >
+            <a
+              href="#contact"
+              className="btn-primary text-lg px-8 py-4 w-full sm:w-auto inline-flex items-center justify-center"
+            >
+              <Mail className="me-2" size={20} aria-hidden="true" />
+              {t("hero.hireMe")}
+            </a>
+            {CV_URL ? (
+              <a
+                href={CV_URL}
+                download
+                className="btn-secondary text-lg px-8 py-4 w-full sm:w-auto inline-flex items-center justify-center"
+              >
+                <Download className="me-2" size={20} aria-hidden="true" />
+                {t("hero.downloadCV")}
+              </a>
+            ) : (
+              <a
+                href="#projects"
+                className="btn-secondary text-lg px-8 py-4 w-full sm:w-auto inline-flex items-center justify-center"
+              >
+                {t("projects.title")}
+              </a>
+            )}
+          </motion.div>
+
+          {/* Credibility strip: real numbers only */}
+          <motion.dl
+            variants={itemVariants}
+            className="mx-auto grid max-w-2xl grid-cols-3 divide-x divide-primary-700 rounded-2xl border border-primary-700 bg-primary-800/60 py-5 mb-10 rtl:divide-x-reverse"
+          >
+            {highlights.map((item) => (
+              <div key={item.label} className="px-3">
+                <dt className="sr-only">{item.label}</dt>
+                <dd className="whitespace-nowrap text-xl sm:text-3xl font-bold text-white">
+                  {item.value}
+                </dd>
+                <dd className="mt-1 text-xs sm:text-sm text-primary-400">
+                  {item.label}
+                </dd>
+              </div>
+            ))}
+          </motion.dl>
+
+          {/* Social links */}
+          <motion.ul
+            variants={itemVariants}
+            className="flex justify-center gap-4"
+          >
+            {socials.map(({ href, label, icon }) => {
+              const Icon = icon;
+              return (
+                <li key={label}>
+                  <a
+                    href={href}
+                    {...(href.startsWith("http")
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
+                    aria-label={label}
+                    className="flex h-12 w-12 items-center justify-center rounded-full border border-primary-700 bg-primary-800 text-primary-300 transition-colors duration-300 hover:border-accent-500 hover:text-accent-400"
+                  >
+                    <Icon size={20} aria-hidden="true" />
+                  </a>
+                </li>
+              );
+            })}
+          </motion.ul>
         </motion.div>
-      </motion.div>
+      </div>
+
+      {/* Scroll hint */}
+      <a
+        href="#about"
+        aria-label={t("nav.about")}
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex h-10 w-10 items-center justify-center rounded-full border border-primary-700 text-primary-400 hover:text-white transition-colors"
+      >
+        <ArrowDown
+          size={18}
+          className="motion-safe:animate-bounce"
+          aria-hidden="true"
+        />
+      </a>
     </section>
   );
 };

@@ -5,85 +5,113 @@
     "skills": "Habilidades",
     "projects": "Proyectos",
     "experience": "Experiencia",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "changeLanguage": "Cambiar idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú"
   },
   "hero": {
     "greeting": "Hola, soy",
     "name": "Ismail Ali",
-    "role": "Desarrollador Frontend / WordPress",
-    "tagline": "Diseño sitios web rápidos, responsivos y fáciles de usar que dan vida a tus ideas.",
+    "role": "Desarrollador web · WordPress y Frontend",
+    "tagline": "Creo sitios web rápidos y responsivos con WordPress, Shopify y otras plataformas, y me estoy especializando en desarrollo frontend moderno con JavaScript y React.",
     "hireMe": "Contrátame",
-    "downloadCV": "Descargar CV"
+    "downloadCV": "Descargar CV",
+    "availability": "Desde Punjab, India · Disponible para proyectos freelance, trabajo remoto y reubicación"
   },
   "about": {
     "about_me": "Sobre mí",
-    "about_description": "Soy un apasionado desarrollador Frontend y WordPress con un Máster en Tecnologías de la Información. Con más de un año de experiencia profesional, me especializo en crear sitios web modernos y responsivos que ofrecen experiencias de usuario excepcionales.",
-    "about_journey": "Mi trayectoria en el desarrollo web comenzó con una sólida base en ciencias de la computación, y desde entonces he perfeccionado mis habilidades en React.js, WordPress y tecnologías web modernas. Me apasiona crear código limpio y eficiente e interfaces de usuario atractivas.",
-    "about_current": "Actualmente trabajo en Appiesoft Web Solutions, enfocado en ampliar mi experiencia y buscar oportunidades para trabajar internacionalmente, especialmente en Europa y los Emiratos Árabes Unidos, donde pueda contribuir a proyectos innovadores y crecer como desarrollador.",
+    "about_description": "Soy desarrollador web con más de 2 años de experiencia profesional y un máster en Tecnologías de la Información. He creado y mejorado más de 15 sitios web de clientes con WordPress, Shopify, Squarespace y otras plataformas.",
+    "about_journey": "Empecé en octubre de 2024 como Diseñador Web en Appiesoft Web Solutions, convirtiendo diseños de Figma y diseños generados con IA en sitios responsivos, desde la primera versión hasta el lanzamiento. Trabajar con clientes me enseñó cómo se construyen, depuran y mantienen los sitios reales, y que una comunicación clara importa tanto como el código.",
+    "about_current": "Desde mayo de 2026 soy Desarrollador Web en SNM Web, donde soy el desarrollador principal de un equipo pequeño. Además, estoy reforzando mis conocimientos de JavaScript y React. Estoy abierto a trabajo remoto en cualquier país y a reubicarme en el extranjero.",
     "stats": {
       "education": "Formación",
       "experience": "Experiencia",
-      "goal": "Objetivo",
-      "goalValue": "Internacional",
-      "projects": "Proyectos en vivo"
+      "goal": "Abierto a",
+      "goalValue": "Reubicación",
+      "projects": "Sitios de clientes",
+      "experienceValue": "2+ años",
+      "projectsValue": "15+"
     },
     "profileCard": {
       "imageAlt": "Foto de perfil de Ismail Ali",
-      "role": "Desarrollador Frontend"
+      "role": "Desarrollador web",
+      "stack": "WordPress • Shopify • React"
     }
   },
   "skills": {
     "title": "Habilidades y Tecnologías",
-    "subtitle": "Tecnologías y herramientas que uso para crear experiencias web hermosas y de alto rendimiento.",
-    "alwaysLearningTitle": "Siempre aprendiendo",
-    "alwaysLearningText": "Exploro constantemente nuevas tecnologías y frameworks para mantenerme al día con las últimas tendencias en desarrollo web. Actualmente profundizo en Next.js, TypeScript y patrones avanzados de React para mejorar mis capacidades de desarrollo.",
-    "proficiency": "Nivel de dominio"
+    "subtitle": "Las herramientas que uso a diario en proyectos de clientes, y las que estoy aprendiendo.",
+    "alwaysLearningTitle": "Aprendiendo ahora",
+    "alwaysLearningText": "Junto al trabajo con clientes, refuerzo mis fundamentos de JavaScript y reconstruyo mis proyectos de React desde cero. Lo siguiente: TypeScript, Next.js y Node.js.",
+    "proficiency": "Nivel de dominio",
+    "learning": "Aprendiendo"
   },
   "projects": {
-    "title": "Mis Proyectos",
-    "subtitle": "Una colección de proyectos en los que he trabajado, que muestran mis habilidades y experiencia.",
+    "title": "Trabajos seleccionados",
+    "subtitle": "Proyectos profesionales para clientes y proyectos personales de React. Los proyectos de clientes están anonimizados por confidencialidad.",
     "viewCode": "Código",
     "viewDemo": "Demo",
     "items": {
       "project1": {
-        "title": "Sitio de Portafolio Moderno",
-        "description": "Un sitio de portafolio responsivo desarrollado con React.js y TailwindCSS, con animaciones fluidas y diseño moderno."
+        "title": "Sitios web de clientes",
+        "status": "Profesional · anonimizado",
+        "description": "Más de 15 sitios corporativos y de e-commerce creados y mejorados en dos agencias: nuevos desarrollos, rediseños, landing pages, correcciones responsivas y optimización de velocidad."
       },
       "project2": {
-        "title": "Tienda E-commerce en WordPress",
-        "description": "Un sitio de comercio electrónico completamente funcional con WordPress y WooCommerce, con diseños personalizados en Elementor."
+        "title": "BoxOfficeBuddy",
+        "status": "Reconstrucción en curso",
+        "description": "Una app para descubrir películas con la API de TMDB, con tendencias, búsqueda y detalles. Creada durante mi máster; ahora la estoy reconstruyendo desde cero con una arquitectura más limpia."
       },
       "project3": {
-        "title": "Aplicación Web con React",
-        "description": "Una aplicación web dinámica desarrollada con React.js, con componentes de UI modernos y diseño responsivo."
+        "title": "Explorer Guide",
+        "status": "Reconstrucción prevista",
+        "description": "Una guía de viajes para descubrir destinos y sitios Patrimonio de la Humanidad de la UNESCO en India, con inicio de sesión de Google mediante Firebase. Creada durante mi máster."
+      },
+      "project4": {
+        "title": "Portfolio personal",
+        "status": "En línea",
+        "description": "Este sitio: creado con React, Tailwind CSS y Framer Motion, disponible en cinco idiomas, con un formulario de contacto basado en una función serverless."
       }
     }
   },
   "experience": {
     "title": "Experiencia Laboral",
-    "subtitle": "Mi trayectoria profesional y los roles que he desempeñado.",
+    "subtitle": "Más de 2 años creando y manteniendo sitios web de clientes en equipos de agencia.",
     "keyResponsibilities": "Responsabilidades clave",
     "items": {
       "exp1": {
-        "title": "Desarrollador Frontend",
-        "location": "Remoto",
-        "period": "2023 – Presente",
-        "description": "Desarrollo y mantenimiento de aplicaciones web modernas usando React.js, WordPress y otras tecnologías frontend.",
-        "responsibility1": "Desarrollar interfaces de usuario responsivas e interactivas con React.js",
-        "responsibility2": "Crear y personalizar sitios WordPress con Elementor y WooCommerce",
-        "responsibility3": "Colaborar con el equipo para entregar soluciones web de alta calidad"
+        "title": "Desarrollador web",
+        "location": "Kurali, Punjab, India · Presencial",
+        "period": "Mayo 2026 – actualidad",
+        "description": "Desarrollador principal de un equipo pequeño, responsable de la parte técnica de los sitios de clientes en varias plataformas.",
+        "responsibility1": "Desarrollador principal de un equipo pequeño: creación de sitios, correcciones técnicas, mejoras de velocidad y SEO.",
+        "responsibility2": "Desarrollo de nuevas páginas, formularios personalizados y funcionalidades en WordPress, Shopify y otros CMS.",
+        "responsibility3": "Creación de secciones de contenido orientadas a SEO y landing pages para Google Ads con ACF Pro y plantillas PHP personalizadas.",
+        "responsibility4": "Mejora del rendimiento eliminando plugins y CSS sin uso, configurando caché, comprimiendo imágenes y usando imágenes específicas por dispositivo cuando la plataforma no lo permite."
+      },
+      "exp2": {
+        "title": "Diseñador web",
+        "location": "Sahibzada Ajit Singh Nagar, Punjab, India · Presencial",
+        "period": "Oct. 2024 – abr. 2026",
+        "description": "Creación de sitios de clientes desde cero, desde el diseño hasta el lanzamiento, con WordPress y otras plataformas.",
+        "responsibility1": "Creé más de 10 sitios de clientes desde cero con WordPress (Elementor, Avada, WooCommerce), Shopify y Squarespace.",
+        "responsibility2": "Convertí diseños de Figma en sitios totalmente responsivos y funcionales, hasta su lanzamiento.",
+        "responsibility3": "Transformé diseños generados con IA (Lovable y herramientas similares) en sitios responsivos editables por el cliente.",
+        "responsibility4": "Detecté y resolví problemas de diseño en escritorio, portátil, tableta y móvil con Chrome DevTools.",
+        "responsibility5": "Grabé tutoriales en vídeo con Loom para que los clientes gestionaran su propio contenido en Elementor."
       }
     }
   },
   "contact": {
     "title": "Ponte en Contacto",
-    "subtitle": "¿Tienes un proyecto en mente? Trabajemos juntos para dar vida a tus ideas.",
+    "subtitle": "¿Tienes un proyecto en mente o un puesto para el que encajo? Hablemos.",
     "info": {
       "title": "Información de Contacto",
-      "description": "No dudes en contactarme si tienes alguna pregunta o te gustaría hablar sobre un proyecto. Siempre estoy abierto a nuevas oportunidades y colaboraciones.",
+      "description": "Cuéntame qué estás construyendo, qué no funciona o qué quieres mejorar, y te responderé con los siguientes pasos. Los reclutadores también son bienvenidos.",
       "emailLabel": "Correo electrónico",
       "locationLabel": "Ubicación",
-      "locationValue": "Disponible para trabajo remoto"
+      "locationValue": "Punjab, India · Abierto a trabajo remoto y reubicación"
     },
     "form": {
       "name": "Nombre",
@@ -102,7 +130,7 @@
     }
   },
   "footer": {
-    "aboutText": "Desarrollador Frontend y WordPress apasionado por crear experiencias web excepcionales que marcan la diferencia.",
+    "aboutText": "Desarrollador web que crea sitios responsivos con WordPress, Shopify y otras plataformas, y avanza hacia el desarrollo frontend moderno con React.",
     "linkHeading": "Enlaces Rápidos",
     "links": {
       "about": "Sobre mí",
@@ -115,9 +143,9 @@
     "contact": {
       "emailLabel": "Correo electrónico:",
       "location": "Ubicación:",
-      "locationtext": "Disponible para trabajo remoto",
+      "locationtext": "Punjab, India (IST)",
       "status": "Estado:",
-      "statustext": "Abierto a oportunidades"
+      "statustext": "Disponible para freelance y empleo"
     },
     "techHeading": "Stack Tecnológico",
     "techCategories": {
@@ -131,5 +159,9 @@
       "made": "Hecho con",
       "tech": "usando React y TailwindCSS"
     }
+  },
+  "meta": {
+    "title": "Ismail Ali — Desarrollador web | WordPress y Frontend",
+    "description": "Ismail Ali es desarrollador web con más de 2 años de experiencia creando sitios responsivos con WordPress, Shopify y otras plataformas, y avanza hacia el frontend con React. Abierto a trabajo remoto y reubicación."
   }
 }

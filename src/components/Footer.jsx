@@ -174,7 +174,7 @@ const Footer = () => {
                 {t("footer.techHeading")}
               </h4>
               <div className="space-y-3">
-                {techCategories.map((category, index) => (
+                {techCategories.map((category) => (
                   <div key={category.title} className="space-y-1">
                     <div className="flex items-center space-x-2">
                       <category.icon size={16} className="text-accent-400" />

@@ -4,10 +4,24 @@ export default async function handler(req, res) {
   if (req.method !== "POST")
     return res.status(405).json({ message: "Method Not Allowed" });
 
-  const { name, email, subject, message } = req.body;
+  const { name, email, subject, message, website } = req.body || {};
 
-  const html = ``;
-  const text = ``;
+  // Honeypot: a hidden field real visitors never fill in. Bots usually do.
+  if (website) return res.status(200).json({ ok: true });
+
+  // Validate on the server too: browser checks can be skipped by anyone calling this URL directly
+  const isText = (value, max) =>
+    typeof value === "string" && value.trim().length > 0 && value.length <= max;
+  if (
+    !isText(name, 100) ||
+    !isText(email, 200) ||
+    !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
+    !isText(message, 5000) ||
+    message.trim().length < 10 ||
+    (subject && (typeof subject !== "string" || subject.length > 200))
+  ) {
+    return res.status(400).json({ ok: false, error: "Invalid form data" });
+  }
 
   try {
     const transporter = nodemailer.createTransport({

@@ -3,39 +3,67 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { useTranslation } from "react-i18next";
-import { ExternalLink, Github, Code } from "lucide-react";
+import {
+  ExternalLink,
+  Github,
+  Briefcase,
+  Clapperboard,
+  Compass,
+  LayoutTemplate,
+} from "lucide-react";
 
 const Projects = () => {
   const { t } = useTranslation();
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
-  const projects = [
-    {
-      title: t("projects.items.project1.title"),
-      description: t("projects.items.project1.description"),
-      technologies: ["React.js", "TailwindCSS", "Framer Motion"],
-      github: "https://github.com/Ismail-webdev",
-      demo: "#",
-      image: "/project1.jpg",
+  // Real projects only. Leave github/demo empty ("") until a link exists:
+  // empty links are hidden, so no button points to "#".
+  // TODO: add repo and live URLs when BoxOfficeBuddy and Explorer Guide are rebuilt.
+  const projects = [1, 2, 3, 4].map((n) => ({
+    id: `project${n}`,
+    title: t(`projects.items.project${n}.title`),
+    status: t(`projects.items.project${n}.status`),
+    description: t(`projects.items.project${n}.description`),
+  }));
+  const details = {
+    // image: add a screenshot path (e.g. "/projects/boxofficebuddy.webp") to replace the icon banner
+    project1: {
+      icon: Briefcase,
+      image: "",
+      technologies: [
+        "WordPress",
+        "Elementor",
+        "ACF Pro",
+        "WooCommerce",
+        "Shopify",
+      ],
+      github: "",
+      demo: "",
     },
-    {
-      title: t("projects.items.project2.title"),
-      description: t("projects.items.project2.description"),
-      technologies: ["WordPress", "WooCommerce", "Elementor"],
-      github: "#",
-      demo: "#",
-      image: "/project2.jpg",
+    project2: {
+      icon: Clapperboard,
+      image: "",
+      technologies: ["React", "Tailwind CSS", "React Router", "TMDB API"],
+      github: "",
+      demo: "",
     },
-    {
-      title: t("projects.items.project3.title"),
-      description: t("projects.items.project3.description"),
-      technologies: ["React.js", "JavaScript", "CSS3"],
-      github: "https://github.com/Ismail-webdev",
-      demo: "#",
-      image: "/project3.jpg",
+    project3: {
+      icon: Compass,
+      image: "",
+      technologies: ["React", "Firebase", "Tailwind CSS", "React Router"],
+      github: "",
+      demo: "",
     },
-  ];
+    project4: {
+      icon: LayoutTemplate,
+      image: "",
+      technologies: ["React", "Tailwind CSS", "Framer Motion", "i18next"],
+      github: "",
+      demo: "",
+    },
+  };
+  projects.forEach((project) => Object.assign(project, details[project.id]));
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -80,22 +108,41 @@ const Projects = () => {
             <div className="w-24 h-1 bg-accent-600 mx-auto mt-4 rounded-full" />
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {projects.map((project, index) => (
+          <div className="grid md:grid-cols-2 gap-8">
+            {projects.map((project) => (
               <motion.div
-                key={index}
+                key={project.id}
                 variants={itemVariants}
-                whileHover={{ y: -10 }}
-                className="bg-primary-900 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-primary-700"
+                whileHover={{ y: -6 }}
+                className="group flex flex-col bg-primary-900 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 border border-primary-700"
               >
-                {/* Project Image Placeholder */}
-                <div className="h-48 bg-gradient-to-br from-accent-900/30 to-primary-700/30 relative overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <Code size={64} className="text-primary-600 opacity-50" />
-                  </div>
+                {/* Project visual: screenshot when available, otherwise an icon banner */}
+                <div className="relative h-44 overflow-hidden border-b border-primary-700 bg-gradient-to-br from-accent-900/40 via-primary-800 to-primary-900">
+                  {project.image ? (
+                    <img
+                      src={project.image}
+                      alt={`${project.title} screenshot`}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    />
+                  ) : (
+                    <div
+                      aria-hidden="true"
+                      className="absolute inset-0 flex items-center justify-center"
+                    >
+                      <div className="absolute inset-0 opacity-[0.08] [background-image:linear-gradient(to_right,#94a3b8_1px,transparent_1px),linear-gradient(to_bottom,#94a3b8_1px,transparent_1px)] [background-size:28px_28px]" />
+                      <span className="relative flex h-16 w-16 items-center justify-center rounded-2xl border border-accent-700/60 bg-primary-900/70 text-accent-400 shadow-lg transition-transform duration-500 group-hover:-translate-y-1">
+                        <project.icon size={30} />
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 <div className="p-6">
+                  <span className="inline-block mb-3 px-2.5 py-0.5 text-xs font-medium rounded-full border border-primary-700 text-accent-400">
+                    {project.status}
+                  </span>
                   <h3 className="text-xl font-bold text-white mb-3">
                     {project.title}
                   </h3>
@@ -117,32 +164,36 @@ const Projects = () => {
 
                   {/* Links */}
                   <div className="flex gap-4">
-                    <motion.a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="flex items-center gap-2 px-4 py-2 bg-primary-800 text-primary-300 rounded-lg hover:bg-accent-600 hover:text-white transition-colors duration-300 border border-primary-700"
-                    >
-                      <Github size={18} />
-                      <span className="text-sm font-medium">
-                        {t("projects.viewCode")}
-                      </span>
-                    </motion.a>
-                    <motion.a
-                      href={project.demo}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      whileHover={{ scale: 1.05 }}
-                      whileTap={{ scale: 0.95 }}
-                      className="flex items-center gap-2 px-4 py-2 bg-accent-600 text-white rounded-lg hover:bg-accent-700 transition-colors duration-300"
-                    >
-                      <ExternalLink size={18} />
-                      <span className="text-sm font-medium">
-                        {t("projects.viewDemo")}
-                      </span>
-                    </motion.a>
+                    {project.github && (
+                      <motion.a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="flex items-center gap-2 px-4 py-2 bg-primary-800 text-primary-300 rounded-lg hover:bg-accent-600 hover:text-white transition-colors duration-300 border border-primary-700"
+                      >
+                        <Github size={18} />
+                        <span className="text-sm font-medium">
+                          {t("projects.viewCode")}
+                        </span>
+                      </motion.a>
+                    )}
+                    {project.demo && (
+                      <motion.a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        whileHover={{ scale: 1.05 }}
+                        whileTap={{ scale: 0.95 }}
+                        className="flex items-center gap-2 px-4 py-2 bg-accent-600 text-white rounded-lg hover:bg-accent-700 transition-colors duration-300"
+                      >
+                        <ExternalLink size={18} />
+                        <span className="text-sm font-medium">
+                          {t("projects.viewDemo")}
+                        </span>
+                      </motion.a>
+                    )}
                   </div>
                 </div>
               </motion.div>
@@ -155,5 +206,3 @@ const Projects = () => {
 };
 
 export default Projects;
-
-
