@@ -124,7 +124,7 @@
       "messagePlaceholder": "Cuéntame sobre tu proyecto...",
       "submit": "Enviar mensaje",
       "success": "¡Gracias! Tu mensaje ha sido enviado correctamente.",
-      "error": "Por favor, completa todos los campos obligatorios.",
+      "error": "No se pudo enviar tu mensaje. Inténtalo de nuevo o escríbeme directamente por correo.",
       "defaultSubject": "Contacto desde el sitio de portafolio",
       "sending": "Enviando..."
     }
@@ -139,6 +139,7 @@
       "experience": "Experiencia",
       "contact": "Contacto"
     },
+    "solidarity": "Estoy con Palestina 🇵🇸",
     "contactHeading": "Ponte en Contacto",
     "contact": {
       "emailLabel": "Correo electrónico:",

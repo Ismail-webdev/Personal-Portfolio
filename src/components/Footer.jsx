@@ -205,10 +205,15 @@ const Footer = () => {
           className="border-t border-primary-800 py-6"
         >
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-primary-400 text-sm font-medium">
-              © {currentYear} {t("footer.copyright.name")}.{" "}
-              {t("footer.copyright.rights")}
-            </p>
+            <div className="text-center md:text-start space-y-1">
+              <p className="text-primary-400 text-sm font-medium">
+                © {currentYear} {t("footer.copyright.name")}.{" "}
+                {t("footer.copyright.rights")}
+              </p>
+              <p className="text-primary-400 text-sm">
+                {t("footer.solidarity")}
+              </p>
+            </div>
 
             <div className="flex items-center space-x-2 text-primary-400 text-sm font-medium">
               <span>{t("footer.copyright.made")}</span>
