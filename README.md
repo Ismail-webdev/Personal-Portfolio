@@ -1,16 +1,98 @@
-# React + Vite
+# Ismail Ali — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, built with React, Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+**Live site:** [ismailali.dev](https://ismailali.dev)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Preview of ismailali.dev](public/og-image.png)
 
-## React Compiler
+## About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+I'm a web developer with 2+ years of professional experience building client websites on WordPress, Shopify, Squarespace and Duda. This portfolio is where I show my work and practise modern frontend development with React.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **5 languages:** English, German, French, Spanish and Arabic, with a full right-to-left layout for Arabic
+- **Lazy-loaded translations:** only English ships in the main bundle; other languages load when selected
+- **Working contact form:** react-hook-form and yup validation on the client, a Vercel serverless function with server-side validation and a honeypot spam trap
+- **SEO and GEO:** meta and Open Graph tags, JSON-LD structured data, `sitemap.xml`, `robots.txt`, `llms.txt` and a plain-HTML fallback for crawlers
+- **Accessible:** semantic HTML, keyboard navigation, labelled form fields, ARIA states on menus, and animations that respect `prefers-reduced-motion`
+- **Fast:** self-hosted variable font and no render-blocking third-party requests
+- **Responsive:** mobile-first layout tested from small phones to large desktops
+
+## Lighthouse (mobile)
+
+| Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|
+| 90 | 100 | 100 | 100 |
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Framework | React 19, Vite 7 |
+| Styling | Tailwind CSS v4 |
+| Animation | Framer Motion |
+| Translations | i18next, react-i18next |
+| Forms | react-hook-form, yup |
+| Email API | Vercel serverless function, Nodemailer |
+| Icons | lucide-react, react-icons |
+| Hosting | Vercel |
+
+## Project structure
+
+```
+api/
+  send-email.js        Serverless function for the contact form
+public/                Favicon, Open Graph image, robots.txt, sitemap.xml, llms.txt
+src/
+  components/          Header, Footer, LanguageSwitcher
+  sections/            Hero, About, Skills, Projects, Experience, Contact
+  i18n/
+    index.js           i18next setup with lazy-loaded languages
+    locales/           en, de, fr, es, ar translation files
+  validation/          Contact form schema (yup)
+  App.jsx
+  main.jsx
+```
+
+## Run it locally
+
+```bash
+git clone https://github.com/Ismail-webdev/Personal-Portfolio.git
+cd Personal-Portfolio
+npm install
+npm run dev
+```
+
+Open http://localhost:5173.
+
+Other scripts:
+
+```bash
+npm run build     # production build
+npm run preview   # preview the production build
+npm run lint      # run ESLint
+```
+
+### Contact form environment variables
+
+The form sends email through Gmail. To use it, add these in Vercel (Settings → Environment Variables), or in a local `.env` file that is never committed:
+
+| Variable | Value |
+|---|---|
+| `MY_EMAIL` | The Gmail address that sends and receives messages |
+| `MY_EMAIL_APP_PASSWORD` | A Gmail [app password](https://myaccount.google.com/apppasswords), saved as a Secret in Vercel |
+
+## Adding a language
+
+1. Copy `src/i18n/locales/en.json` to a new file, for example `it.json`, and translate the values.
+2. Add the language code to `supportedLanguages` in `src/i18n/index.js`.
+3. Add it to the `languages` list in `src/components/LanguageSwitcher.jsx`, for example `{ code: "it", name: "Italiano" }`.
+
+## Contact
+
+- Portfolio: [ismailali.dev](https://ismailali.dev)
+- LinkedIn: [linkedin.com/in/ismailali082](https://linkedin.com/in/ismailali082)
+
+© Ismail Ali. The code is shared so others can learn from it; please don't publish it as your own portfolio.
