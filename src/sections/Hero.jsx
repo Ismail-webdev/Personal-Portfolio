@@ -10,12 +10,19 @@ const CV_URL = "";
 const Hero = () => {
   const { t } = useTranslation();
 
+  // The container only staggers its children; it doesn't fade (see textVariants)
   const containerVariants = {
-    hidden: { opacity: 0 },
+    hidden: {},
     visible: {
-      opacity: 1,
       transition: { staggerChildren: 0.12, delayChildren: 0.1 },
     },
+  };
+
+  // Greeting, name, role and tagline slide in but never start invisible:
+  // the browser can paint them immediately, which keeps LCP (Largest Contentful Paint) fast.
+  const textVariants = {
+    hidden: { y: 20 },
+    visible: { y: 0, transition: { duration: 0.6, ease: "easeOut" } },
   };
 
   const itemVariants = {
@@ -81,28 +88,28 @@ const Hero = () => {
           </motion.p>
 
           <motion.p
-            variants={itemVariants}
+            variants={textVariants}
             className="text-accent-400 font-medium text-lg mb-3"
           >
             {t("hero.greeting")}
           </motion.p>
 
           <motion.h1
-            variants={itemVariants}
+            variants={textVariants}
             className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-5"
           >
             Ismail Ali
           </motion.h1>
 
           <motion.p
-            variants={itemVariants}
+            variants={textVariants}
             className="text-xl sm:text-2xl md:text-3xl font-medium bg-gradient-to-r from-accent-300 to-primary-200 bg-clip-text text-transparent mb-6"
           >
             {t("hero.role")}
           </motion.p>
 
           <motion.p
-            variants={itemVariants}
+            variants={textVariants}
             className="text-lg md:text-xl text-primary-300 max-w-2xl mx-auto leading-relaxed mb-10"
           >
             {t("hero.tagline")}

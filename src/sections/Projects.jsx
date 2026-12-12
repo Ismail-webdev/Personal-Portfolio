@@ -3,10 +3,11 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 import {
   ExternalLink,
   Github,
-  Briefcase,
+  FileText,
   Clapperboard,
   Compass,
   LayoutTemplate,
@@ -20,7 +21,8 @@ const Projects = () => {
   // Real projects only. Leave github/demo empty ("") until a link exists:
   // empty links are hidden, so no button points to "#".
   // TODO: add repo and live URLs when BoxOfficeBuddy and Explorer Guide are rebuilt.
-  const projects = [1, 2, 3, 4].map((n) => ({
+  // Client work lives in the Case Studies section; this section shows React projects.
+  const projects = [4, 2, 3].map((n) => ({
     id: `project${n}`,
     title: t(`projects.items.project${n}.title`),
     status: t(`projects.items.project${n}.status`),
@@ -28,19 +30,6 @@ const Projects = () => {
   }));
   const details = {
     // image: add a screenshot path (e.g. "/projects/boxofficebuddy.webp") to replace the icon banner
-    project1: {
-      icon: Briefcase,
-      image: "",
-      technologies: [
-        "WordPress",
-        "Elementor",
-        "ACF Pro",
-        "WooCommerce",
-        "Shopify",
-      ],
-      github: "",
-      demo: "",
-    },
     project2: {
       icon: Clapperboard,
       image: "",
@@ -57,10 +46,11 @@ const Projects = () => {
     },
     project4: {
       icon: LayoutTemplate,
-      image: "",
+      image: "/case-studies/portfolio.webp",
+      caseStudy: "/case-studies/portfolio",
       technologies: ["React", "Tailwind CSS", "Framer Motion", "i18next"],
-      github: "",
-      demo: "",
+      github: "https://github.com/Ismail-webdev/Personal-Portfolio",
+      demo: "https://ismailali.dev",
     },
   };
   projects.forEach((project) => Object.assign(project, details[project.id]));
@@ -108,7 +98,7 @@ const Projects = () => {
             <div className="w-24 h-1 bg-accent-600 mx-auto mt-4 rounded-full" />
           </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {projects.map((project) => (
               <motion.div
                 key={project.id}
@@ -139,14 +129,14 @@ const Projects = () => {
                   )}
                 </div>
 
-                <div className="p-6">
-                  <span className="inline-block mb-3 px-2.5 py-0.5 text-xs font-medium rounded-full border border-primary-700 text-accent-400">
+                <div className="flex flex-1 flex-col p-6">
+                  <span className="self-start inline-block mb-3 px-2.5 py-0.5 text-xs font-medium rounded-full border border-primary-700 text-accent-400">
                     {project.status}
                   </span>
                   <h3 className="text-xl font-bold text-white mb-3">
                     {project.title}
                   </h3>
-                  <p className="text-primary-300 mb-4 leading-relaxed">
+                  <p className="flex-1 text-primary-300 mb-4 leading-relaxed">
                     {project.description}
                   </p>
 
@@ -163,7 +153,18 @@ const Projects = () => {
                   </div>
 
                   {/* Links */}
-                  <div className="flex gap-4">
+                  <div className="flex flex-wrap gap-3">
+                    {project.caseStudy && (
+                      <Link
+                        to={project.caseStudy}
+                        className="flex items-center gap-2 px-4 py-2 bg-primary-800 text-primary-300 rounded-lg hover:bg-accent-600 hover:text-white transition-colors duration-300 border border-primary-700"
+                      >
+                        <FileText size={18} aria-hidden="true" />
+                        <span className="text-sm font-medium">
+                          {t("projects.caseStudy")}
+                        </span>
+                      </Link>
+                    )}
                     {project.github && (
                       <motion.a
                         href={project.github}

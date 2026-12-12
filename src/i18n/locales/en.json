@@ -4,6 +4,7 @@
     "about": "About",
     "skills": "Skills",
     "projects": "Projects",
+    "caseStudies": "Case Studies",
     "experience": "Experience",
     "contact": "Contact",
     "changeLanguage": "Change language",
@@ -13,17 +14,17 @@
   "hero": {
     "greeting": "Hello, I'm",
     "name": "Ismail Ali",
-    "role": "Web Developer · WordPress & Frontend",
-    "tagline": "I build fast, responsive websites on WordPress, Shopify and other platforms, and I'm growing into modern frontend development with JavaScript and React.",
+    "role": "Frontend Developer · React & JavaScript",
+    "tagline": "I build fast, accessible React interfaces, backed by 2+ years of shipping responsive client websites on WordPress, Shopify and other platforms.",
     "hireMe": "Hire Me",
     "downloadCV": "Download CV",
     "availability": "Based in Punjab, India · Open to freelance work, remote roles and relocation"
   },
   "about": {
     "about_me": "About Me",
-    "about_description": "I'm a web developer with 2+ years of professional experience and a Master's degree in Information Technology. I've built and improved 15+ client websites across WordPress, Shopify, Squarespace and other platforms.",
+    "about_description": "I'm a frontend developer focused on React and modern JavaScript, with 2+ years of professional experience and a Master's degree in Information Technology. I've built and improved 15+ client websites across WordPress, Shopify, Squarespace and other platforms.",
     "about_journey": "I started as a Web Designer at Appiesoft Web Solutions in October 2024, turning Figma and AI-generated designs into responsive websites, from first build to launch. Client work taught me how real websites are built, debugged and maintained, and that clear communication matters as much as code.",
-    "about_current": "Since May 2026 I've been a Web Developer at SNM Web, where I'm the primary developer on a small team. Alongside work, I'm strengthening my JavaScript and React skills. I'm open to remote roles worldwide and to relocating abroad.",
+    "about_current": "Since May 2026 I've been a Web Developer at SNM Web, where I'm the primary developer on a small team. Outside client work, I build with React: this portfolio is a React and Vite app in 5 languages, and I'm rebuilding BoxOfficeBuddy, a movie app using the TMDB API. I'm open to remote roles worldwide and to relocating abroad.",
     "stats": {
       "education": "Education",
       "experience": "Experience",
@@ -35,29 +36,24 @@
     },
     "profileCard": {
       "imageAlt": "Profile picture of Ismail Ali",
-      "role": "Web Developer",
-      "stack": "WordPress • Shopify • React"
+      "role": "Frontend Developer",
+      "stack": "React • JavaScript • Tailwind CSS"
     }
   },
   "skills": {
     "title": "Skills & Technologies",
-    "subtitle": "The tools I use in my day-to-day client work, and the ones I'm learning next.",
+    "subtitle": "The frontend stack I build with, plus the platforms I use in client work.",
     "alwaysLearningTitle": "Currently learning",
     "alwaysLearningText": "Alongside client work, I'm strengthening my JavaScript fundamentals and rebuilding my React projects from scratch. Next on my list: TypeScript, Next.js and Node.js.",
     "proficiency": "Proficiency",
     "learning": "Learning"
   },
   "projects": {
-    "title": "Selected Work",
-    "subtitle": "Professional client work and personal React projects. Client projects are anonymised to respect confidentiality.",
+    "title": "Personal Projects",
+    "subtitle": "React projects I build to sharpen my frontend skills, from idea to deployment.",
     "viewCode": "Code",
     "viewDemo": "Demo",
     "items": {
-      "project1": {
-        "title": "Client Website Work",
-        "status": "Professional · anonymised",
-        "description": "15+ business and e-commerce websites built and improved across two agencies: new builds, redesigns, landing pages, responsive fixes and page speed work."
-      },
       "project2": {
         "title": "BoxOfficeBuddy",
         "status": "Rebuild in progress",
@@ -73,7 +69,8 @@
         "status": "Live",
         "description": "This website: built with React, Tailwind CSS and Framer Motion, available in five languages, with a contact form powered by a serverless function."
       }
-    }
+    },
+    "caseStudy": "Case study"
   },
   "experience": {
     "title": "Work Experience",
@@ -130,7 +127,7 @@
     }
   },
   "footer": {
-    "aboutText": "Web developer building responsive websites on WordPress, Shopify and other platforms, and growing into modern frontend development with React.",
+    "aboutText": "Frontend developer focused on React and modern JavaScript, with 2+ years of experience shipping responsive client websites.",
     "linkHeading": "Quick Links",
     "links": {
       "about": "About",
@@ -162,7 +159,29 @@
     }
   },
   "meta": {
-    "title": "Ismail Ali — Web Developer | WordPress & Frontend",
-    "description": "Ismail Ali is a web developer with 2+ years of experience building responsive websites on WordPress, Shopify and other platforms, growing into frontend development with React. Open to remote roles and relocation."
+    "title": "Ismail Ali — Frontend Developer | React & JavaScript",
+    "description": "Ismail Ali is a frontend developer focused on React and modern JavaScript, with 2+ years of professional experience and 15+ client websites. Open to remote roles and relocation."
+  },
+  "caseStudies": {
+    "title": "Client Case Studies",
+    "subtitle": "Real client work from my agency roles: the problem, what I did and the result. Private clients are anonymised.",
+    "readMore": "Read case study",
+    "back": "Back to case studies",
+    "overview": "Overview",
+    "client": "The client & goal",
+    "challenge": "The challenge",
+    "approach": "My approach",
+    "built": "What I built",
+    "result": "The result",
+    "tech": "Tech used",
+    "liveSite": "View live site",
+    "viewCode": "View code",
+    "englishOnly": "This case study is available in English.",
+    "ctaTitle": "Have a similar project?",
+    "ctaText": "I'm open to freelance work and full-time roles. Tell me what you need.",
+    "ctaButton": "Get in touch",
+    "next": "Next case study",
+    "notFound": "Case study not found.",
+    "home": "Back to home"
   }
 }
