@@ -50,7 +50,8 @@ const LanguageSwitcher = () => {
         whileTap={{ scale: 0.95 }}
         type="button"
         onClick={() => setIsDropdownOpen((prev) => !prev)}
-        aria-label={`${t("nav.changeLanguage")}: ${currentLanguage.name}`}
+        // The visible code (e.g. "EN") is part of the accessible name, as WCAG 2.5.3 recommends
+        aria-label={`${currentLanguage.code.toUpperCase()}, ${t("nav.changeLanguage")}: ${currentLanguage.name}`}
         aria-expanded={isDropdownOpen}
         aria-haspopup="true"
         className="flex items-center space-x-2 p-2 rounded-lg bg-primary-800 text-primary-300 hover:bg-accent-600 hover:text-white transition-colors duration-300"
@@ -78,11 +79,11 @@ const LanguageSwitcher = () => {
                   type="button"
                   lang={language.code}
                   aria-current={
-                    i18n.language === language.code ? "true" : undefined
+                    i18n.resolvedLanguage === language.code ? "true" : undefined
                   }
                   onClick={() => handleLanguageChange(language.code)}
                   className={`w-full flex items-center space-x-3 px-4 py-2 text-sm transition-colors duration-200 ${
-                    i18n.language === language.code
+                    i18n.resolvedLanguage === language.code
                       ? "text-accent-400 bg-accent-900/20"
                       : "text-primary-300 hover:text-white"
                   }`}
@@ -91,7 +92,7 @@ const LanguageSwitcher = () => {
                     {language.code}
                   </span>
                   <span className="font-medium">{language.name}</span>
-                  {i18n.language === language.code && (
+                  {i18n.resolvedLanguage === language.code && (
                     <motion.div
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}

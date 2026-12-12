@@ -10,6 +10,7 @@ import {
   Code,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { useSectionNav } from "../utils/useSectionNav";
 
 const Footer = () => {
   const { t } = useTranslation();
@@ -37,6 +38,7 @@ const Footer = () => {
     { name: t("footer.links.about"), href: "#about" },
     { name: t("footer.links.skills"), href: "#skills" },
     { name: t("footer.links.projects"), href: "#projects" },
+    { name: t("nav.caseStudies"), href: "#case-studies" },
     { name: t("footer.links.experience"), href: "#experience" },
     { name: t("footer.links.contact"), href: "#contact" },
   ];
@@ -58,12 +60,7 @@ const Footer = () => {
       technologies: ["Git", "Chrome DevTools", "Vite", "VS Code"],
     },
   ];
-  const scrollToSection = (href) => {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+  const scrollToSection = useSectionNav();
 
   return (
     <footer className="bg-primary-900 text-white">

@@ -1,13 +1,16 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 import LanguageSwitcher from "./LanguageSwitcher";
+import { useSectionNav } from "../utils/useSectionNav";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { t, i18n } = useTranslation();
+  const goTo = useSectionNav();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -22,16 +25,31 @@ const Header = () => {
     { name: t("nav.about"), href: "#about" },
     { name: t("nav.skills"), href: "#skills" },
     { name: t("nav.projects"), href: "#projects" },
+    { name: t("nav.caseStudies"), href: "#case-studies" },
     { name: t("nav.experience"), href: "#experience" },
     { name: t("nav.contact"), href: "#contact" },
   ];
 
+  // Section the mobile menu should scroll to once it has finished closing.
+  const pendingHref = useRef(null);
+
   const scrollToSection = (href) => {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
+    goTo(href);
+  };
+
+  // Mobile: close the menu first, then scroll. Scrolling while the menu's
+  // closing animation runs makes the browser cancel the smooth scroll.
+  const scrollFromMobileMenu = (href) => {
+    pendingHref.current = href;
     setIsMobileMenuOpen(false);
+  };
+
+  const handleMenuAnimationComplete = () => {
+    if (!isMobileMenuOpen && pendingHref.current) {
+      const href = pendingHref.current;
+      pendingHref.current = null;
+      goTo(href);
+    }
   };
 
   return (
@@ -48,15 +66,14 @@ const Header = () => {
       <div className="container-custom lg:px-0 px-4">
         <div className="flex items-center justify-between py-4">
           {/* Logo */}
-          <motion.div
-            whileHover={{ scale: 1.05 }}
-            className="text-2xl font-bold text-accent-600"
-          >
-            Ismail Ali
+          <motion.div whileHover={{ scale: 1.05 }}>
+            <Link to="/" className="text-2xl font-bold text-accent-600">
+              Ismail Ali
+            </Link>
           </motion.div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center space-x-8">
+          <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
             {navItems.map((item, index) => (
               <motion.button
                 key={item.name}
@@ -102,15 +119,17 @@ const Header = () => {
             opacity: isMobileMenuOpen ? 1 : 0,
           }}
           transition={{ duration: 0.3 }}
+          onAnimationComplete={handleMenuAnimationComplete}
           className="lg:hidden overflow-hidden bg-primary-900"
         >
           <div className="py-4 space-y-2">
             {navItems.map((item) => (
               <button
                 key={item.name}
-                onClick={() => scrollToSection(item.href)}
+                type="button"
+                onClick={() => scrollFromMobileMenu(item.href)}
                 className={` ${
-                  i18n.language === "ar" ? "text-right " : "text-left "
+                  i18n.resolvedLanguage === "ar" ? "text-right " : "text-left "
                 }block w-full  px-4 py-2 text-white hover:bg-primary-800 rounded-lg transition-colors duration-300`}
               >
                 {item.name}

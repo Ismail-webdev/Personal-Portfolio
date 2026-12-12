@@ -1,31 +1,30 @@
-import React, { useEffect } from "react";
+import React, { Suspense, lazy, useEffect } from "react";
+import { Routes, Route, useLocation } from "react-router-dom";
 import { MotionConfig } from "framer-motion";
-import Header from "./components/Header";
 import { useTranslation } from "react-i18next";
-import Hero from "./sections/Hero";
+import Header from "./components/Header";
 import Footer from "./components/Footer";
-import About from "./sections/About";
-import Skills from "./sections/Skills";
-import Projects from "./sections/Projects";
-import Experience from "./sections/Experience";
-import Contact from "./sections/Contact";
+import Home from "./pages/Home";
+
+// Case study pages are a separate chunk: homepage visitors don't download them
+const CaseStudyPage = lazy(() => import("./pages/CaseStudyPage"));
+
+// New page (not a #section link): start at the top
+const ScrollToTop = () => {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    if (!hash) window.scrollTo(0, 0);
+  }, [pathname, hash]);
+  return null;
+};
 
 const App = () => {
-  const { t, i18n } = useTranslation();
+  const { i18n } = useTranslation();
 
   useEffect(() => {
-    document.documentElement.setAttribute(
-      "dir",
-      i18n.language === "ar" ? "rtl" : "ltr",
-    );
-    document.documentElement.setAttribute("lang", i18n.language);
-
-    // Page title and description follow the selected language
-    document.title = t("meta.title");
-    document
-      .querySelector('meta[name="description"]')
-      ?.setAttribute("content", t("meta.description"));
-  }, [i18n.language, t]);
+    document.documentElement.setAttribute("dir", i18n.resolvedLanguage === "ar" ? "rtl" : "ltr");
+    document.documentElement.setAttribute("lang", i18n.resolvedLanguage);
+  }, [i18n.resolvedLanguage]);
 
   return (
     // reducedMotion="user": animations are skipped for visitors who turn off motion in their OS settings
@@ -39,15 +38,17 @@ const App = () => {
           Skip to main content
         </a>
 
+        <ScrollToTop />
         <Header />
 
         <main id="main-content">
-          <Hero />
-          <About />
-          <Skills />
-          <Projects />
-          <Experience />
-          <Contact />
+          <Suspense fallback={<div className="min-h-screen" />}>
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/case-studies/:slug" element={<CaseStudyPage />} />
+              <Route path="*" element={<Home />} />
+            </Routes>
+          </Suspense>
         </main>
 
         <Footer />
