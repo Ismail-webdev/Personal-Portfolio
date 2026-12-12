@@ -1,11 +1,19 @@
 # Ismail Ali
 
-> Web developer based in Punjab, India, with 2+ years of professional experience (since October 2024). Builds and improves websites on WordPress, Shopify, Squarespace and Duda, and is growing into frontend development with JavaScript and React. Open to freelance work, remote roles and relocation. Time zone: IST (UTC+5:30).
+> Frontend developer based in Punjab, India, focused on React and modern JavaScript, with 2+ years of professional experience (since October 2024) and 15+ client websites on WordPress, Shopify, Squarespace and Duda. Open to freelance work, remote roles and relocation. Time zone: IST (UTC+5:30).
 
 ## Experience
 - Web Developer, SNM Web (May 2026 – present): primary developer on a small team; website builds, technical fixes, page speed and SEO; ACF Pro with custom PHP templates; Shopify, Squarespace, Duda.
 - Web Designer, Appiesoft Web Solutions Pvt Ltd (Oct 2024 – Apr 2026): built 10+ client websites with WordPress (Elementor, Avada, WooCommerce), Shopify and Squarespace; Figma and AI-generated designs to responsive websites.
 - 15+ client websites in total.
+
+## Case studies
+- [WordPress speed optimization](https://ismailali.dev/case-studies/wordpress-speed-optimization): mobile PageSpeed 64 to 92 without design changes (SNM Web, 2026).
+- [Queensland landscaping website](https://ismailali.dev/case-studies/queensland-landscaping-website): Duda redesign, service pages, mobile PageSpeed 72 to 92 (SNM Web, 2026).
+- [Law firm Google Ads landing pages](https://ismailali.dev/case-studies/law-firm-google-ads-landing-pages): reusable WordPress templates with ACF Pro and PHP; client reported more leads (SNM Web, 2026).
+- [Dental SaaS landing page](https://ismailali.dev/case-studies/dental-saas-landing-page): WordPress and Elementor build from Figma (Appiesoft, 2025).
+- [Education consulting website redesign](https://ismailali.dev/case-studies/education-consulting-website-redesign): WordPress and Elementor redesign (Appiesoft, 2025).
+- [This portfolio](https://ismailali.dev/case-studies/portfolio): React, Vite, Tailwind CSS, 5 languages including Arabic RTL.
 
 ## Education
 - M.Sc. Information Technology, Panjab University (2022–2024)

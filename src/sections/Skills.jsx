@@ -50,6 +50,11 @@ const Skills = () => {
       icon: <FaReact />,
     },
     {
+      name: "TailwindCSS",
+      color: "from-teal-500 to-teal-600",
+      icon: <SiTailwindcss />,
+    },
+    {
       name: "WordPress",
       color: "from-blue-700 to-blue-800",
       icon: <FaWordpress />,
@@ -73,11 +78,6 @@ const Skills = () => {
       name: "Squarespace",
       color: "from-gray-700 to-gray-800",
       icon: <SiSquarespace />,
-    },
-    {
-      name: "TailwindCSS",
-      color: "from-teal-500 to-teal-600",
-      icon: <SiTailwindcss />,
     },
     {
       name: "Figma",

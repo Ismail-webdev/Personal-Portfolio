@@ -4,6 +4,7 @@
     "about": "À propos",
     "skills": "Compétences",
     "projects": "Projets",
+    "caseStudies": "Études de cas",
     "experience": "Expérience",
     "contact": "Contact",
     "changeLanguage": "Changer de langue",
@@ -13,17 +14,17 @@
   "hero": {
     "greeting": "Bonjour, je suis",
     "name": "Ismail Ali",
-    "role": "Développeur web · WordPress & Frontend",
-    "tagline": "Je crée des sites web rapides et responsives avec WordPress, Shopify et d'autres plateformes, et je me spécialise dans le développement frontend moderne avec JavaScript et React.",
+    "role": "Développeur Frontend · React & JavaScript",
+    "tagline": "Je crée des interfaces React rapides et accessibles, fort de plus de 2 ans d'expérience dans la réalisation de sites clients responsives sur WordPress, Shopify et d'autres plateformes.",
     "hireMe": "M'engager",
     "downloadCV": "Télécharger le CV",
     "availability": "Basé au Pendjab, Inde · Ouvert aux missions freelance, au télétravail et à la relocalisation"
   },
   "about": {
     "about_me": "À propos de moi",
-    "about_description": "Je suis développeur web avec plus de 2 ans d'expérience professionnelle et un master en technologies de l'information. J'ai créé et amélioré plus de 15 sites clients avec WordPress, Shopify, Squarespace et d'autres plateformes.",
+    "about_description": "Je suis développeur frontend spécialisé en React et JavaScript moderne, avec plus de 2 ans d'expérience professionnelle et un master en technologies de l'information. J'ai créé et amélioré plus de 15 sites clients sur WordPress, Shopify, Squarespace et d'autres plateformes.",
     "about_journey": "J'ai commencé en octobre 2024 comme Web Designer chez Appiesoft Web Solutions, en transformant des maquettes Figma et des designs générés par IA en sites responsives, de la conception à la mise en ligne. Le travail avec les clients m'a appris comment de vrais sites sont construits, débogués et maintenus, et qu'une communication claire compte autant que le code.",
-    "about_current": "Depuis mai 2026, je suis développeur web chez SNM Web, où je suis le développeur principal d'une petite équipe. En parallèle, je renforce mes compétences en JavaScript et React. Je suis ouvert au télétravail partout dans le monde et à une relocalisation à l'étranger.",
+    "about_current": "Depuis mai 2026, je suis Web Developer chez SNM Web, où je suis le développeur principal d'une petite équipe. En dehors du travail client, je développe avec React : ce portfolio est une application React et Vite en 5 langues, et je reconstruis BoxOfficeBuddy, une application de films basée sur l'API TMDB. Je suis ouvert au télétravail partout dans le monde et à une relocalisation à l'étranger.",
     "stats": {
       "education": "Formation",
       "experience": "Expérience",
@@ -35,29 +36,24 @@
     },
     "profileCard": {
       "imageAlt": "Photo de profil d'Ismail Ali",
-      "role": "Développeur web",
-      "stack": "WordPress • Shopify • React"
+      "role": "Développeur Frontend",
+      "stack": "React • JavaScript • Tailwind CSS"
     }
   },
   "skills": {
     "title": "Compétences & Technologies",
-    "subtitle": "Les outils que j'utilise au quotidien pour mes clients, et ceux que j'apprends ensuite.",
+    "subtitle": "La stack frontend avec laquelle je développe, et les plateformes que j'utilise pour mes clients.",
     "alwaysLearningTitle": "En cours d'apprentissage",
     "alwaysLearningText": "En parallèle de mon travail, je renforce mes bases en JavaScript et je reconstruis mes projets React de zéro. Prochaines étapes : TypeScript, Next.js et Node.js.",
     "proficiency": "Niveau de maîtrise",
     "learning": "En apprentissage"
   },
   "projects": {
-    "title": "Travaux sélectionnés",
-    "subtitle": "Projets clients professionnels et projets React personnels. Les projets clients sont anonymisés par souci de confidentialité.",
+    "title": "Projets personnels",
+    "subtitle": "Des projets React pour affiner mes compétences frontend, de l'idée au déploiement.",
     "viewCode": "Code",
     "viewDemo": "Démo",
     "items": {
-      "project1": {
-        "title": "Sites web clients",
-        "status": "Professionnel · anonymisé",
-        "description": "Plus de 15 sites d'entreprise et e-commerce créés et améliorés dans deux agences : nouveaux sites, refontes, landing pages, corrections responsives et optimisation des performances."
-      },
       "project2": {
         "title": "BoxOfficeBuddy",
         "status": "Refonte en cours",
@@ -73,7 +69,8 @@
         "status": "En ligne",
         "description": "Ce site : construit avec React, Tailwind CSS et Framer Motion, disponible en cinq langues, avec un formulaire de contact géré par une fonction serverless."
       }
-    }
+    },
+    "caseStudy": "Étude de cas"
   },
   "experience": {
     "title": "Expérience Professionnelle",
@@ -130,7 +127,7 @@
     }
   },
   "footer": {
-    "aboutText": "Développeur web créant des sites responsives avec WordPress, Shopify et d'autres plateformes, et progressant vers le développement frontend moderne avec React.",
+    "aboutText": "Développeur frontend spécialisé en React et JavaScript moderne, avec plus de 2 ans d'expérience dans la création de sites clients responsives.",
     "linkHeading": "Liens Rapides",
     "links": {
       "about": "À propos",
@@ -162,7 +159,29 @@
     }
   },
   "meta": {
-    "title": "Ismail Ali — Développeur web | WordPress & Frontend",
-    "description": "Ismail Ali est développeur web avec plus de 2 ans d'expérience dans la création de sites responsives avec WordPress, Shopify et d'autres plateformes, et progresse vers le frontend avec React. Ouvert au télétravail et à la relocalisation."
+    "title": "Ismail Ali — Développeur Frontend | React & JavaScript",
+    "description": "Ismail Ali est un développeur frontend spécialisé en React et JavaScript moderne, avec plus de 2 ans d'expérience professionnelle et plus de 15 sites clients. Ouvert au télétravail et à la relocalisation."
+  },
+  "caseStudies": {
+    "title": "Études de cas clients",
+    "subtitle": "De vrais projets clients réalisés en agence : le problème, ce que j'ai fait et le résultat. Les clients privés sont anonymisés.",
+    "readMore": "Lire l'étude de cas",
+    "back": "Retour aux études de cas",
+    "overview": "Aperçu",
+    "client": "Le client et l'objectif",
+    "challenge": "Le défi",
+    "approach": "Mon approche",
+    "built": "Ce que j'ai réalisé",
+    "result": "Le résultat",
+    "tech": "Technologies utilisées",
+    "liveSite": "Voir le site en ligne",
+    "viewCode": "Voir le code",
+    "englishOnly": "Cette étude de cas est disponible en anglais.",
+    "ctaTitle": "Vous avez un projet similaire ?",
+    "ctaText": "Je suis ouvert aux missions freelance et aux postes à temps plein. Dites-moi ce dont vous avez besoin.",
+    "ctaButton": "Me contacter",
+    "next": "Étude de cas suivante",
+    "notFound": "Étude de cas introuvable.",
+    "home": "Retour à l'accueil"
   }
 }
