@@ -93,8 +93,8 @@ const Contact = () => {
     {
       icon: Mail,
       label: t("contact.info.emailLabel"),
-      value: "ismailali.webdev@gmail.com",
-      href: "mailto:ismailali.webdev@gmail.com",
+      value: "ismail@ismailali.dev",
+      href: "mailto:ismail@ismailali.dev",
     },
     {
       icon: Linkedin,
