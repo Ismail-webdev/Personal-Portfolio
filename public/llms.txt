@@ -24,5 +24,6 @@ TypeScript, Next.js, Node.js
 
 ## Links
 - Portfolio and contact form: https://ismailali.dev/#contact
+- CV (PDF): https://ismailali.dev/Ismail_Ali_CV.pdf
 - GitHub: https://github.com/Ismail-webdev
 - LinkedIn: https://linkedin.com/in/ismailali082

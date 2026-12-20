@@ -5,7 +5,7 @@ import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
 
 // TODO: put your CV in /public (e.g. /public/Ismail-Ali-CV.pdf) and set the path here.
 // While this is empty, the Download CV button stays hidden.
-const CV_URL = "";
+const CV_URL = "/Ismail_Ali_CV.pdf";
 
 const Hero = () => {
   const { t } = useTranslation();
