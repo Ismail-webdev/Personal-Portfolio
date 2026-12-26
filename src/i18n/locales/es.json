@@ -2,6 +2,7 @@
   "nav": {
     "home": "Inicio",
     "about": "Sobre mí",
+    "services": "Servicios",
     "skills": "Habilidades",
     "projects": "Proyectos",
     "caseStudies": "Casos de estudio",
@@ -18,18 +19,18 @@
     "tagline": "Creo interfaces en React rápidas y accesibles, respaldado por más de 2 años desarrollando sitios web responsivos para clientes en WordPress, Shopify y otras plataformas.",
     "hireMe": "Contrátame",
     "downloadCV": "Descargar CV",
-    "availability": "Desde Punjab, India · Disponible para proyectos freelance, trabajo remoto y reubicación"
+    "availability": "Punjab, India · Disponible a tiempo completo (presencial o remoto) y freelance"
   },
   "about": {
     "about_me": "Sobre mí",
     "about_description": "Soy desarrollador frontend especializado en React y JavaScript moderno, con más de 2 años de experiencia profesional y un máster en Tecnologías de la Información. He creado y mejorado más de 15 sitios web de clientes en WordPress, Shopify, Squarespace y otras plataformas.",
     "about_journey": "Empecé en octubre de 2024 como Diseñador Web en Appiesoft Web Solutions, convirtiendo diseños de Figma y diseños generados con IA en sitios responsivos, desde la primera versión hasta el lanzamiento. Trabajar con clientes me enseñó cómo se construyen, depuran y mantienen los sitios reales, y que una comunicación clara importa tanto como el código.",
-    "about_current": "Desde mayo de 2026 soy Web Developer en SNM Web, donde soy el desarrollador principal de un equipo pequeño. Fuera del trabajo con clientes, desarrollo con React: este portfolio es una aplicación de React y Vite en 5 idiomas, y estoy reconstruyendo BoxOfficeBuddy, una aplicación de películas que usa la API de TMDB. Estoy abierto a trabajo remoto en todo el mundo y a reubicarme en el extranjero.",
+    "about_current": "Desde mayo de 2026 soy Web Developer en SNM Web, donde soy el desarrollador principal de un equipo pequeño. Fuera del trabajo con clientes, desarrollo con React: este portfolio es una aplicación de React y Vite en 5 idiomas, y estoy reconstruyendo BoxOfficeBuddy, una aplicación de películas que usa la API de TMDB. Estoy abierto a empleos a tiempo completo, presenciales o remotos, a reubicarme en el extranjero y a proyectos freelance.",
     "stats": {
       "education": "Formación",
       "experience": "Experiencia",
       "goal": "Abierto a",
-      "goalValue": "Reubicación",
+      "goalValue": "Tiempo completo y freelance",
       "projects": "Sitios de clientes",
       "experienceValue": "2+ años",
       "projectsValue": "15+"
@@ -39,6 +40,56 @@
       "role": "Desarrollador Frontend",
       "stack": "React • JavaScript • Tailwind CSS"
     }
+  },
+  "services": {
+    "title": "Cómo puedo ayudarte",
+    "subtitle": "Para agencias, empresas y equipos de producto: sitios web e interfaces entregados a tiempo, con tu marca o con la mía.",
+    "items": {
+      "whiteLabel": {
+        "title": "Desarrollo web white-label",
+        "text": "Sitios en WordPress, Shopify, Duda y Squarespace hechos a partir de tu diseño en Figma o tu brief, entregados con la marca de tu agencia. Sin problema con NDA."
+      },
+      "speed": {
+        "title": "Velocidad y Core Web Vitals",
+        "text": "Auditorías y mejoras que suben las puntuaciones reales, como de 64 a 92 y de 72 a 92 en PageSpeed móvil, sin rediseñar el sitio."
+      },
+      "landing": {
+        "title": "Landing pages para anuncios y negocios locales",
+        "text": "Páginas para Google Ads y negocios de servicios locales, con formularios de presupuesto, llamada con un clic y SEO básico."
+      },
+      "react": {
+        "title": "Desarrollo frontend con React",
+        "text": "Interfaces React rápidas y accesibles con Tailwind CSS, componentes reutilizables y soporte multilingüe."
+      }
+    },
+    "processTitle": "Cómo trabajo",
+    "steps": {
+      "brief": {
+        "title": "Brief",
+        "text": "Compartes el diseño, el contenido y los accesos. Confirmo el alcance y los plazos por escrito."
+      },
+      "build": {
+        "title": "Desarrollo",
+        "text": "Desarrollo mobile-first siguiendo tus procesos, herramientas y nomenclatura."
+      },
+      "check": {
+        "title": "Revisión",
+        "text": "Probado en escritorio, tablet y móvil, con una revisión de PageSpeed antes de la entrega."
+      },
+      "launch": {
+        "title": "Lanzamiento",
+        "text": "Puesta en marcha, un vídeo en Loom para que tu equipo pueda editar, y soporte después del lanzamiento."
+      }
+    },
+    "badges": [
+      "White-label y NDA",
+      "Actualizaciones asíncronas con Loom",
+      "IST (UTC+5:30), horario flexible",
+      "Dominio, DNS y SSL"
+    ],
+    "cta": "Empezar un proyecto",
+    "video": "Ver mi vídeo de presentación",
+    "videoNote": "Abre YouTube"
   },
   "skills": {
     "title": "Habilidades y Tecnologías",
@@ -108,7 +159,7 @@
       "description": "Cuéntame qué estás construyendo, qué no funciona o qué quieres mejorar, y te responderé con los siguientes pasos. Los reclutadores también son bienvenidos.",
       "emailLabel": "Correo electrónico",
       "locationLabel": "Ubicación",
-      "locationValue": "Punjab, India · Abierto a trabajo remoto y reubicación"
+      "locationValue": "Punjab, India · Disponible para tiempo completo (presencial, remoto o reubicación) y freelance"
     },
     "form": {
       "name": "Nombre",
@@ -160,7 +211,7 @@
   },
   "meta": {
     "title": "Ismail Ali — Desarrollador Frontend | React y JavaScript",
-    "description": "Ismail Ali es un desarrollador frontend especializado en React y JavaScript moderno, con más de 2 años de experiencia profesional y más de 15 sitios web de clientes. Abierto a trabajo remoto y reubicación."
+    "description": "Ismail Ali, desarrollador frontend (React) con 2+ años de experiencia y 15+ webs de clientes. Disponible para tiempo completo (presencial o remoto) y freelance."
   },
   "caseStudies": {
     "title": "Casos de estudio de clientes",

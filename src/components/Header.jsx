@@ -23,6 +23,7 @@ const Header = () => {
   const navItems = [
     { name: t("nav.home"), href: "#home" },
     { name: t("nav.about"), href: "#about" },
+    { name: t("nav.services"), href: "#services" },
     { name: t("nav.skills"), href: "#skills" },
     { name: t("nav.projects"), href: "#projects" },
     { name: t("nav.caseStudies"), href: "#case-studies" },

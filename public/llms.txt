@@ -1,11 +1,18 @@
 # Ismail Ali
 
-> Frontend developer based in Punjab, India, focused on React and modern JavaScript, with 2+ years of professional experience (since October 2024) and 15+ client websites on WordPress, Shopify, Squarespace and Duda. Open to freelance work, remote roles and relocation. Time zone: IST (UTC+5:30).
+> Frontend developer based in Punjab, India, focused on React and modern JavaScript, with 2+ years of professional experience (since October 2024) and 15+ client websites on WordPress, Shopify, Squarespace and Duda. Open to full-time roles (onsite, remote or relocation) and freelance projects. Time zone: IST (UTC+5:30).
 
 ## Experience
 - Web Developer, SNM Web (May 2026 – present): primary developer on a small team; website builds, technical fixes, page speed and SEO; ACF Pro with custom PHP templates; Shopify, Squarespace, Duda.
 - Web Designer, Appiesoft Web Solutions Pvt Ltd (Oct 2024 – Apr 2026): built 10+ client websites with WordPress (Elementor, Avada, WooCommerce), Shopify and Squarespace; Figma and AI-generated designs to responsive websites.
 - 15+ client websites in total.
+
+## Services
+- White-label website delivery for agencies (WordPress, Shopify, Duda, Squarespace), NDA-friendly
+- Page speed and Core Web Vitals optimisation
+- Landing pages for Google Ads and local service businesses
+- React frontend development
+- Intro video: https://www.youtube.com/watch?v=TLsGUlypvOk
 
 ## Case studies
 - [WordPress speed optimization](https://ismailali.dev/case-studies/wordpress-speed-optimization): mobile PageSpeed 64 to 92 without design changes (SNM Web, 2026).

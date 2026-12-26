@@ -2,6 +2,7 @@
   "nav": {
     "home": "Accueil",
     "about": "À propos",
+    "services": "Services",
     "skills": "Compétences",
     "projects": "Projets",
     "caseStudies": "Études de cas",
@@ -18,18 +19,18 @@
     "tagline": "Je crée des interfaces React rapides et accessibles, fort de plus de 2 ans d'expérience dans la réalisation de sites clients responsives sur WordPress, Shopify et d'autres plateformes.",
     "hireMe": "M'engager",
     "downloadCV": "Télécharger le CV",
-    "availability": "Basé au Pendjab, Inde · Ouvert aux missions freelance, au télétravail et à la relocalisation"
+    "availability": "Pendjab, Inde · Ouvert au temps plein (sur site ou à distance) & freelance"
   },
   "about": {
     "about_me": "À propos de moi",
     "about_description": "Je suis développeur frontend spécialisé en React et JavaScript moderne, avec plus de 2 ans d'expérience professionnelle et un master en technologies de l'information. J'ai créé et amélioré plus de 15 sites clients sur WordPress, Shopify, Squarespace et d'autres plateformes.",
     "about_journey": "J'ai commencé en octobre 2024 comme Web Designer chez Appiesoft Web Solutions, en transformant des maquettes Figma et des designs générés par IA en sites responsives, de la conception à la mise en ligne. Le travail avec les clients m'a appris comment de vrais sites sont construits, débogués et maintenus, et qu'une communication claire compte autant que le code.",
-    "about_current": "Depuis mai 2026, je suis Web Developer chez SNM Web, où je suis le développeur principal d'une petite équipe. En dehors du travail client, je développe avec React : ce portfolio est une application React et Vite en 5 langues, et je reconstruis BoxOfficeBuddy, une application de films basée sur l'API TMDB. Je suis ouvert au télétravail partout dans le monde et à une relocalisation à l'étranger.",
+    "about_current": "Depuis mai 2026, je suis Web Developer chez SNM Web, où je suis le développeur principal d'une petite équipe. En dehors du travail client, je développe avec React : ce portfolio est une application React et Vite en 5 langues, et je reconstruis BoxOfficeBuddy, une application de films basée sur l'API TMDB. Je suis ouvert aux postes à temps plein, sur site ou à distance, à une relocalisation à l'étranger et aux missions freelance.",
     "stats": {
       "education": "Formation",
       "experience": "Expérience",
       "goal": "Ouvert à",
-      "goalValue": "Relocalisation",
+      "goalValue": "Temps plein & freelance",
       "projects": "Sites clients",
       "experienceValue": "2+ ans",
       "projectsValue": "15+"
@@ -39,6 +40,56 @@
       "role": "Développeur Frontend",
       "stack": "React • JavaScript • Tailwind CSS"
     }
+  },
+  "services": {
+    "title": "Comment je peux vous aider",
+    "subtitle": "Pour les agences, les entreprises et les équipes produit : des sites et des interfaces livrés à temps, sous votre marque ou la mienne.",
+    "items": {
+      "whiteLabel": {
+        "title": "Création de sites en marque blanche",
+        "text": "Sites WordPress, Shopify, Duda et Squarespace réalisés à partir de votre maquette Figma ou de votre brief, livrés sous la marque de votre agence. NDA possible."
+      },
+      "speed": {
+        "title": "Vitesse & Core Web Vitals",
+        "text": "Audits et optimisations qui améliorent les vrais scores, par exemple de 64 à 92 et de 72 à 92 sur PageSpeed mobile, sans refonte."
+      },
+      "landing": {
+        "title": "Landing pages pour publicités & entreprises locales",
+        "text": "Pages pour Google Ads et entreprises de services locales, avec formulaires de devis, appel en un clic et bases du SEO."
+      },
+      "react": {
+        "title": "Développement frontend React",
+        "text": "Interfaces React rapides et accessibles avec Tailwind CSS, composants réutilisables et support multilingue."
+      }
+    },
+    "processTitle": "Ma méthode",
+    "steps": {
+      "brief": {
+        "title": "Brief",
+        "text": "Vous partagez le design, les contenus et les accès. Je confirme le périmètre et le délai par écrit."
+      },
+      "build": {
+        "title": "Réalisation",
+        "text": "Un développement mobile-first qui suit vos processus, vos outils et vos conventions."
+      },
+      "check": {
+        "title": "Vérification",
+        "text": "Testé sur ordinateur, tablette et mobile, avec un contrôle PageSpeed avant la livraison."
+      },
+      "launch": {
+        "title": "Mise en ligne",
+        "text": "Mise en ligne, une vidéo Loom pour que votre équipe puisse modifier le site, et un suivi après le lancement."
+      }
+    },
+    "badges": [
+      "Marque blanche & NDA",
+      "Suivi asynchrone avec Loom",
+      "IST (UTC+5:30), horaires flexibles",
+      "Domaine, DNS & SSL"
+    ],
+    "cta": "Démarrer un projet",
+    "video": "Voir ma vidéo de présentation",
+    "videoNote": "Ouvre YouTube"
   },
   "skills": {
     "title": "Compétences & Technologies",
@@ -108,7 +159,7 @@
       "description": "Dites-moi ce que vous construisez, ce qui ne fonctionne pas ou ce que vous souhaitez améliorer, et je reviendrai vers vous avec les prochaines étapes. Les recruteurs sont également les bienvenus.",
       "emailLabel": "E-mail",
       "locationLabel": "Localisation",
-      "locationValue": "Pendjab, Inde · Ouvert au télétravail et à la relocalisation"
+      "locationValue": "Pendjab, Inde · Ouvert aux postes à temps plein (sur site, à distance ou relocalisation) et au freelance"
     },
     "form": {
       "name": "Nom",
@@ -160,7 +211,7 @@
   },
   "meta": {
     "title": "Ismail Ali — Développeur Frontend | React & JavaScript",
-    "description": "Ismail Ali est un développeur frontend spécialisé en React et JavaScript moderne, avec plus de 2 ans d'expérience professionnelle et plus de 15 sites clients. Ouvert au télétravail et à la relocalisation."
+    "description": "Ismail Ali, développeur frontend (React), 2+ ans d'expérience et 15+ sites clients. Ouvert aux postes à temps plein (sur site ou à distance) et au freelance."
   },
   "caseStudies": {
     "title": "Études de cas clients",

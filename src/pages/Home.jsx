@@ -3,6 +3,7 @@ import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Hero from "../sections/Hero";
 import About from "../sections/About";
+import Services from "../sections/Services";
 import Skills from "../sections/Skills";
 import Projects from "../sections/Projects";
 import CaseStudies from "../sections/CaseStudies";
@@ -34,6 +35,7 @@ const Home = () => {
     <>
       <Hero />
       <About />
+      <Services />
       <Skills />
       <Projects />
       <CaseStudies />
