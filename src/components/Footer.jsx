@@ -36,6 +36,7 @@ const Footer = () => {
 
   const quickLinks = [
     { name: t("footer.links.about"), href: "#about" },
+    { name: t("nav.services"), href: "#services" },
     { name: t("footer.links.skills"), href: "#skills" },
     { name: t("footer.links.projects"), href: "#projects" },
     { name: t("nav.caseStudies"), href: "#case-studies" },

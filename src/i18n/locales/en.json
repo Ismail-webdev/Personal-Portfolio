@@ -2,6 +2,7 @@
   "nav": {
     "home": "Home",
     "about": "About",
+    "services": "Services",
     "skills": "Skills",
     "projects": "Projects",
     "caseStudies": "Case Studies",
@@ -18,18 +19,18 @@
     "tagline": "I build fast, accessible React interfaces, backed by 2+ years of shipping responsive client websites on WordPress, Shopify and other platforms.",
     "hireMe": "Hire Me",
     "downloadCV": "Download CV",
-    "availability": "Based in Punjab, India · Open to freelance work, remote roles and relocation"
+    "availability": "Punjab, India · Open to full-time (onsite or remote) & freelance work"
   },
   "about": {
     "about_me": "About Me",
     "about_description": "I'm a frontend developer focused on React and modern JavaScript, with 2+ years of professional experience and a Master's degree in Information Technology. I've built and improved 15+ client websites across WordPress, Shopify, Squarespace and other platforms.",
     "about_journey": "I started as a Web Designer at Appiesoft Web Solutions in October 2024, turning Figma and AI-generated designs into responsive websites, from first build to launch. Client work taught me how real websites are built, debugged and maintained, and that clear communication matters as much as code.",
-    "about_current": "Since May 2026 I've been a Web Developer at SNM Web, where I'm the primary developer on a small team. Outside client work, I build with React: this portfolio is a React and Vite app in 5 languages, and I'm rebuilding BoxOfficeBuddy, a movie app using the TMDB API. I'm open to remote roles worldwide and to relocating abroad.",
+    "about_current": "Since May 2026 I've been a Web Developer at SNM Web, where I'm the primary developer on a small team. Outside client work, I build with React: this portfolio is a React and Vite app in 5 languages, and I'm rebuilding BoxOfficeBuddy, a movie app using the TMDB API. I'm open to full-time roles, onsite or remote, to relocating abroad, and to freelance projects.",
     "stats": {
       "education": "Education",
       "experience": "Experience",
       "goal": "Open to",
-      "goalValue": "Relocation",
+      "goalValue": "Full-time & freelance",
       "projects": "Client websites",
       "experienceValue": "2+ years",
       "projectsValue": "15+"
@@ -39,6 +40,56 @@
       "role": "Frontend Developer",
       "stack": "React • JavaScript • Tailwind CSS"
     }
+  },
+  "services": {
+    "title": "How I Can Help",
+    "subtitle": "For agencies, businesses and product teams: websites and interfaces delivered on time, under your brand or mine.",
+    "items": {
+      "whiteLabel": {
+        "title": "White-label website delivery",
+        "text": "WordPress, Shopify, Duda and Squarespace sites built from your Figma file or brief and delivered under your agency's brand. NDA-friendly."
+      },
+      "speed": {
+        "title": "Page speed & Core Web Vitals",
+        "text": "Audits and fixes that move real scores, like 64 → 92 and 72 → 92 on mobile PageSpeed, without redesigning the site."
+      },
+      "landing": {
+        "title": "Landing pages for ads & local businesses",
+        "text": "Pages for Google Ads and local service businesses, with quote forms, click-to-call and on-page SEO basics."
+      },
+      "react": {
+        "title": "React frontend development",
+        "text": "Fast, accessible React interfaces with Tailwind CSS, reusable components and multi-language support."
+      }
+    },
+    "processTitle": "How I work",
+    "steps": {
+      "brief": {
+        "title": "Brief",
+        "text": "You share the design, content and access. I confirm scope and timeline in writing."
+      },
+      "build": {
+        "title": "Build",
+        "text": "A mobile-first build that follows your process, tools and naming."
+      },
+      "check": {
+        "title": "Check",
+        "text": "Tested on desktop, tablet and mobile, with a PageSpeed check before handover."
+      },
+      "launch": {
+        "title": "Launch",
+        "text": "Go-live, a Loom walkthrough so your team can edit, and support after launch."
+      }
+    },
+    "badges": [
+      "White-label & NDA-friendly",
+      "Async updates with Loom",
+      "IST (UTC+5:30), flexible overlap",
+      "Domain, DNS & SSL setup"
+    ],
+    "cta": "Start a project",
+    "video": "Watch my video intro",
+    "videoNote": "Opens YouTube"
   },
   "skills": {
     "title": "Skills & Technologies",
@@ -108,7 +159,7 @@
       "description": "Tell me what you're building, what isn't working, or what you'd like to improve, and I'll get back to you with the next steps. Recruiters and hiring managers are welcome too.",
       "emailLabel": "Email",
       "locationLabel": "Location",
-      "locationValue": "Punjab, India · Open to remote roles and relocation"
+      "locationValue": "Punjab, India · Open to full-time roles (onsite, remote or relocation) and freelance projects"
     },
     "form": {
       "name": "Name",
@@ -160,7 +211,7 @@
   },
   "meta": {
     "title": "Ismail Ali — Frontend Developer | React & JavaScript",
-    "description": "Ismail Ali is a frontend developer focused on React and modern JavaScript, with 2+ years of professional experience and 15+ client websites. Open to remote roles and relocation."
+    "description": "Ismail Ali, frontend developer (React) with 2+ years of experience and 15+ client websites. Open to full-time roles (onsite or remote) and freelance work."
   },
   "caseStudies": {
     "title": "Client Case Studies",
