@@ -50,7 +50,7 @@ const Hero = () => {
       label: "LinkedIn",
       icon: Linkedin,
     },
-    { href: "mailto:ismailali.webdev@gmail.com", label: "Email", icon: Mail },
+    { href: "mailto:ismail@ismailali.dev", label: "Email", icon: Mail },
   ];
 
   return (

@@ -29,7 +29,7 @@ const Footer = () => {
     },
     {
       icon: Mail,
-      href: "mailto:ismailali.webdev@gmail.com",
+      href: "mailto:ismail@ismailali.dev",
       label: "Send an email to Ismail",
     },
   ];
@@ -140,11 +140,11 @@ const Footer = () => {
                     {t("footer.contact.emailLabel")}
                   </span>{" "}
                   <a
-                    href="mailto:ismailali.webdev@gmail.com"
+                    href="mailto:ismail@ismailali.dev"
                     rel="noopener noreferrer"
                     target="_blank"
                   >
-                    ismailali.webdev@gmail.com
+                    ismail@ismailali.dev
                   </a>
                 </p>
                 <p className="text-primary-300">

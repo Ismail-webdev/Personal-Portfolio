@@ -36,7 +36,8 @@ export default async function handler(req, res) {
 
     await transporter.sendMail({
       from: `"Portfolio Contact" <${process.env.MY_EMAIL}>`,
-      to: process.env.MY_EMAIL,
+      // Where messages arrive: CONTACT_TO_EMAIL if set in Vercel, otherwise the sending Gmail account
+      to: process.env.CONTACT_TO_EMAIL || process.env.MY_EMAIL,
       replyTo: email,
       subject: subject || `Message from ${name}`,
       text: `
