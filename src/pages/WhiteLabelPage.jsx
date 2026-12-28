@@ -17,6 +17,12 @@ import {
 import { setPageMeta } from "../utils/pageMeta";
 import { getCaseStudy } from "../data/caseStudies";
 import { testimonials } from "../data/testimonials";
+import {
+  WHITE_LABEL_URL,
+  WHITE_LABEL_TITLE,
+  WHITE_LABEL_DESCRIPTION,
+  WHITE_LABEL_FAQ as FAQ,
+} from "../data/whiteLabelSeo";
 
 const EMAIL = "ismail@ismailali.dev";
 const EMAIL_HREF = `mailto:${EMAIL}?subject=${encodeURIComponent("White-label project")}`;
@@ -50,50 +56,6 @@ const RESULTS = [
   "queensland-landscaping-website",
   "law-firm-google-ads-landing-pages",
 ].map(getCaseStudy);
-
-const FAQ = [
-  {
-    q: "How do I pay?",
-    a: (
-      <>
-        New agencies pay 50% upfront and 50% on delivery. After that, monthly hours are paid at the
-        start of each month. Pay by Wise, PayPal or bank transfer, whichever suits you.
-      </>
-    ),
-  },
-  {
-    q: "Are revisions included?",
-    a: (
-      <>
-        Yes. A fixed price usually includes 2 rounds of revisions on the agreed scope. For bigger
-        projects, we agree the number in the quote.
-      </>
-    ),
-  },
-  {
-    q: "How do you get access to the site?",
-    a: "Create a separate login for me with only the access the task needs. I never ask for your main account password, and you can remove my access when the work is done.",
-  },
-  {
-    q: "What if something breaks?",
-    a: (
-      <>
-        I take a full backup before making any changes, and I test on a staging site first, so your
-        client's live site isn't touched until you approve.
-      </>
-    ),
-  },
-  {
-    q: "When are you available?",
-    a: (
-      <>
-        I'm based in India (IST, UTC+5:30) and currently work on agency projects in the evenings and
-        at weekends (IST), which overlaps with UK mornings and Australian afternoons. I'm also open
-        to a full-time role with the right agency.
-      </>
-    ),
-  },
-];
 
 const OFFERS = [
   {
@@ -139,10 +101,9 @@ const WhiteLabelPage = () => {
 
   useEffect(() => {
     setPageMeta({
-      title: "White-label WordPress Developer for Agencies | Ismail Ali",
-      description:
-        "White-label WordPress developer for agencies: speed fixes, Elementor and WooCommerce builds, landing pages and Shopify edits, under your brand.",
-      canonical: "https://ismailali.dev/white-label",
+      title: WHITE_LABEL_TITLE,
+      description: WHITE_LABEL_DESCRIPTION,
+      canonical: WHITE_LABEL_URL,
     });
   }, []);
 

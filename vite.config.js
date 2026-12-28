@@ -1,10 +1,11 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import prerenderPages from "./scripts/prerenderPages.js";
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), tailwindcss({})],
+  plugins: [react(), tailwindcss({}), prerenderPages()],
   build: {
     // The vendor file is ~150 KB gzipped (React, Framer Motion, i18next, form libraries).
     chunkSizeWarningLimit: 500,

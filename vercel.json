@@ -1,3 +1,12 @@
 {
-  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/white-label", "destination": "/white-label/index.html" },
+    { "source": "/case-studies/wordpress-speed-optimization", "destination": "/case-studies/wordpress-speed-optimization/index.html" },
+    { "source": "/case-studies/queensland-landscaping-website", "destination": "/case-studies/queensland-landscaping-website/index.html" },
+    { "source": "/case-studies/law-firm-google-ads-landing-pages", "destination": "/case-studies/law-firm-google-ads-landing-pages/index.html" },
+    { "source": "/case-studies/dental-saas-landing-page", "destination": "/case-studies/dental-saas-landing-page/index.html" },
+    { "source": "/case-studies/education-consulting-website-redesign", "destination": "/case-studies/education-consulting-website-redesign/index.html" },
+    { "source": "/case-studies/portfolio", "destination": "/case-studies/portfolio/index.html" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
 }
