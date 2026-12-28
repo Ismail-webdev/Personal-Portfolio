@@ -89,7 +89,9 @@
     ],
     "cta": "Démarrer un projet",
     "video": "Voir ma vidéo de présentation",
-    "videoNote": "Ouvre YouTube"
+    "videoNote": "Ouvre YouTube",
+    "agencyLink": "Marque blanche pour agences",
+    "englishOnlyPage": "Cette page est disponible uniquement en anglais."
   },
   "skills": {
     "title": "Compétences & Technologies",

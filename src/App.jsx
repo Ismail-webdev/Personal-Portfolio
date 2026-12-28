@@ -8,6 +8,7 @@ import Home from "./pages/Home";
 
 // Case study pages are a separate chunk: homepage visitors don't download them
 const CaseStudyPage = lazy(() => import("./pages/CaseStudyPage"));
+const WhiteLabelPage = lazy(() => import("./pages/WhiteLabelPage"));
 
 // New page (not a #section link): start at the top
 const ScrollToTop = () => {
@@ -46,6 +47,7 @@ const App = () => {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/case-studies/:slug" element={<CaseStudyPage />} />
+              <Route path="/white-label" element={<WhiteLabelPage />} />
               <Route path="*" element={<Home />} />
             </Routes>
           </Suspense>

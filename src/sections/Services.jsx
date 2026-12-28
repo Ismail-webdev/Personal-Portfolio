@@ -1,7 +1,8 @@
 import React, { useRef } from "react";
+import { Link } from "react-router-dom";
 import { motion, useInView } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { Layers, Gauge, MousePointerClick, Code2, Check, PlayCircle, Mail } from "lucide-react";
+import { Layers, Gauge, MousePointerClick, Code2, Check, PlayCircle, Mail, ArrowRight } from "lucide-react";
 
 // Short intro video (YouTube). Opens in a new tab instead of an embedded player,
 // so the homepage doesn't load YouTube's heavy scripts.
@@ -64,9 +65,18 @@ const Services = () => {
                 <h3 className="mb-2 text-lg font-bold text-white">
                   {t(`services.items.${service.key}.title`)}
                 </h3>
-                <p className="leading-relaxed text-primary-300">
+                <p className="flex-1 leading-relaxed text-primary-300">
                   {t(`services.items.${service.key}.text`)}
                 </p>
+                {service.key === "whiteLabel" && (
+                  <Link
+                    to="/white-label"
+                    className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-accent-300 hover:text-accent-200"
+                  >
+                    {t("services.agencyLink")}
+                    <ArrowRight size={16} aria-hidden="true" className="rtl:rotate-180" />
+                  </Link>
+                )}
               </motion.li>
             ))}
           </ul>

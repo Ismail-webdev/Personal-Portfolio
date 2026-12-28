@@ -7,7 +7,9 @@ export function useSectionNav() {
   const navigate = useNavigate();
 
   return (href) => {
-    if (pathname === "/") {
+    if (href.startsWith("/")) {
+      navigate(href); // a separate page, e.g. "/white-label"
+    } else if (pathname === "/") {
       document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
     } else {
       navigate(`/${href}`);

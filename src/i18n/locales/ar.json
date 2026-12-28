@@ -89,7 +89,9 @@
     ],
     "cta": "ابدأ مشروعًا",
     "video": "شاهد الفيديو التعريفي",
-    "videoNote": "يفتح YouTube"
+    "videoNote": "يفتح YouTube",
+    "agencyLink": "علامة بيضاء للوكالات",
+    "englishOnlyPage": "هذه الصفحة متوفرة باللغة الإنجليزية فقط."
   },
   "skills": {
     "title": "المهارات والتقنيات",

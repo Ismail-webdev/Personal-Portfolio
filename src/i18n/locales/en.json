@@ -89,7 +89,9 @@
     ],
     "cta": "Start a project",
     "video": "Watch my video intro",
-    "videoNote": "Opens YouTube"
+    "videoNote": "Opens YouTube",
+    "agencyLink": "White-label for agencies",
+    "englishOnlyPage": "This page is available in English only."
   },
   "skills": {
     "title": "Skills & Technologies",

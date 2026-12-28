@@ -12,6 +12,7 @@
 - Page speed and Core Web Vitals optimisation
 - Landing pages for Google Ads and local service businesses
 - React frontend development
+- White-label details for agencies: https://ismailali.dev/white-label
 - Intro video: https://www.youtube.com/watch?v=TLsGUlypvOk
 
 ## Case studies

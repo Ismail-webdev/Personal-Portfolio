@@ -89,7 +89,9 @@
     ],
     "cta": "Projekt starten",
     "video": "Mein Vorstellungsvideo ansehen",
-    "videoNote": "Öffnet YouTube"
+    "videoNote": "Öffnet YouTube",
+    "agencyLink": "White-Label für Agenturen",
+    "englishOnlyPage": "Diese Seite ist nur auf Englisch verfügbar."
   },
   "skills": {
     "title": "Fähigkeiten & Technologien",
