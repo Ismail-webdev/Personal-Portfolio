@@ -107,6 +107,11 @@
     "viewCode": "Code",
     "viewDemo": "Démo",
     "items": {
+      "project5": {
+        "title": "SAFINA",
+        "status": "En ligne · Équipe bénévole",
+        "description": "Un atlas interactif de l'histoire intellectuelle islamique en Asie du Sud, réalisé avec une petite équipe bénévole. J'ai créé le premier design de la page d'accueil, que Saim a fait évoluer vers le design vert du site. J'ai ensuite réuni notre travail pour le lancement, rétabli la carte interactive, testé le site sur ordinateur et sur mobile, et identifié l'origine d'une erreur de chargement : la mise en veille du serveur."
+      },
       "project2": {
         "title": "BoxOfficeBuddy",
         "status": "Refonte en cours",

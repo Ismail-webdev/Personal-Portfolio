@@ -107,6 +107,11 @@
     "viewCode": "Code",
     "viewDemo": "Demo",
     "items": {
+      "project5": {
+        "title": "SAFINA",
+        "status": "Live · Volunteer team",
+        "description": "An interactive atlas of South Asian Islamic intellectual history, built with a small volunteer team. I created the first homepage design, which Saim developed into the site's green design. I then brought our work together for launch, restored the interactive map, tested it on desktop and phone sizes, and traced a loading error to the server going to sleep."
+      },
       "project2": {
         "title": "BoxOfficeBuddy",
         "status": "Rebuild in progress",

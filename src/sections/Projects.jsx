@@ -22,13 +22,20 @@ const Projects = () => {
   // empty links are hidden, so no button points to "#".
   // TODO: add repo and live URLs when BoxOfficeBuddy and Explorer Guide are rebuilt.
   // Client work lives in the Case Studies section; this section shows React projects.
-  const projects = [4, 2, 3].map((n) => ({
+  const projects = [5, 4, 2, 3].map((n) => ({
     id: `project${n}`,
     title: t(`projects.items.project${n}.title`),
     status: t(`projects.items.project${n}.status`),
     description: t(`projects.items.project${n}.description`),
   }));
   const details = {
+    project5: {
+      icon: Compass,
+      image: "/projects/safina.webp",
+      technologies: ["React", "TypeScript", "Tailwind CSS"],
+      github: "",
+      demo: "https://safinasa.com/",
+    },
     // image: add a screenshot path (e.g. "/projects/boxofficebuddy.webp") to replace the icon banner
     project2: {
       icon: Clapperboard,
@@ -98,7 +105,7 @@ const Projects = () => {
             <div className="w-24 h-1 bg-accent-600 mx-auto mt-4 rounded-full" />
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
             {projects.map((project) => (
               <motion.div
                 key={project.id}

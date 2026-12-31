@@ -107,6 +107,11 @@
     "viewCode": "Code",
     "viewDemo": "Demo",
     "items": {
+      "project5": {
+        "title": "SAFINA",
+        "status": "Live · Ehrenamtliches Team",
+        "description": "Ein interaktiver Atlas der islamischen Geistesgeschichte Südasiens, gebaut mit einem kleinen ehrenamtlichen Team. Ich habe das erste Homepage-Design erstellt, das Saim zum grünen Design der Website weiterentwickelt hat. Danach habe ich unsere Arbeit für den Launch zusammengeführt, die interaktive Karte wiederhergestellt, die Seite auf Desktop- und Smartphone-Größen getestet und einen Ladefehler auf den schlafenden Server zurückgeführt."
+      },
       "project2": {
         "title": "BoxOfficeBuddy",
         "status": "Neuaufbau in Arbeit",

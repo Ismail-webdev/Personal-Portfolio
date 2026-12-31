@@ -107,6 +107,11 @@
     "viewCode": "Código",
     "viewDemo": "Demo",
     "items": {
+      "project5": {
+        "title": "SAFINA",
+        "status": "En línea · Equipo voluntario",
+        "description": "Un atlas interactivo de la historia intelectual islámica del sur de Asia, creado con un pequeño equipo voluntario. Hice el primer diseño de la página de inicio, que Saim convirtió en el diseño verde del sitio. Después reuní nuestro trabajo para el lanzamiento, restauré el mapa interactivo, lo probé en ordenador y en móvil, y descubrí que un error de carga se debía a que el servidor entraba en reposo."
+      },
       "project2": {
         "title": "BoxOfficeBuddy",
         "status": "Reconstrucción en curso",
