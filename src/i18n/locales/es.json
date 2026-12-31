@@ -102,8 +102,8 @@
     "learning": "Aprendiendo"
   },
   "projects": {
-    "title": "Proyectos personales",
-    "subtitle": "Proyectos en React con los que perfecciono mis habilidades frontend, desde la idea hasta el despliegue.",
+    "title": "Proyectos",
+    "subtitle": "Proyectos en React, desde mis propios desarrollos hasta trabajo en equipo ya publicado.",
     "viewCode": "Código",
     "viewDemo": "Demo",
     "items": {

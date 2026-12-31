@@ -102,8 +102,8 @@
     "learning": "Lerne ich"
   },
   "projects": {
-    "title": "Eigene Projekte",
-    "subtitle": "React-Projekte, mit denen ich meine Frontend-Fähigkeiten schärfe – von der Idee bis zum Deployment.",
+    "title": "Projekte",
+    "subtitle": "React-Projekte – von eigenen Builds bis zu live geschalteter Teamarbeit.",
     "viewCode": "Code",
     "viewDemo": "Demo",
     "items": {

@@ -102,8 +102,8 @@
     "learning": "Learning"
   },
   "projects": {
-    "title": "Personal Projects",
-    "subtitle": "React projects I build to sharpen my frontend skills, from idea to deployment.",
+    "title": "Projects",
+    "subtitle": "React projects, from my own builds to live team work.",
     "viewCode": "Code",
     "viewDemo": "Demo",
     "items": {
