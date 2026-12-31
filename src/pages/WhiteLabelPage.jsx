@@ -306,7 +306,9 @@ const WhiteLabelPage = () => {
 
           {testimonials.length > 0 && (
             <Section title="What people say">
-              <ul className="grid gap-6 md:grid-cols-2">
+              <ul
+                className={`grid gap-6 ${testimonials.length > 1 ? "md:grid-cols-2" : "max-w-3xl"}`}
+              >
                 {testimonials.map((review) => (
                   <li
                     key={review.name}

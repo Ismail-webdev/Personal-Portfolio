@@ -10,4 +10,13 @@
 //   company: "Agency name", // or "" if they'd rather not name the company
 //   link: "https://www.linkedin.com/in/...", // optional: where visitors can check the review
 // },
-export const testimonials = [];
+export const testimonials = [
+  {
+    quote:
+      "What stood out to me was his ability to take ownership, figure things out, and keep things moving. He's someone who brings good energy to a team and is genuinely invested in doing good work. I'd happily recommend Ismail to anyone looking for someone reliable, proactive, and easy to work with.",
+    name: "Ali Asad",
+    role: "Product Engineer & Co-founder",
+    company: "Bonscape",
+    link: "https://www.linkedin.com/in/ismailali082/details/recommendations/",
+  },
+];
