@@ -153,6 +153,10 @@
       }
     }
   },
+  "testimonials": {
+    "title": "Ce qu'on dit de moi",
+    "opensNewTab": "s'ouvre dans un nouvel onglet"
+  },
   "contact": {
     "title": "Prendre Contact",
     "subtitle": "Un projet en tête, ou un poste qui pourrait me correspondre ? Parlons-en.",

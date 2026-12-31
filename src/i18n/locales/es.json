@@ -153,6 +153,10 @@
       }
     }
   },
+  "testimonials": {
+    "title": "Lo que dicen de mí",
+    "opensNewTab": "se abre en una pestaña nueva"
+  },
   "contact": {
     "title": "Ponte en Contacto",
     "subtitle": "¿Tienes un proyecto en mente o un puesto para el que encajo? Hablemos.",

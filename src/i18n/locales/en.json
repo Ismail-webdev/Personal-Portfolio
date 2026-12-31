@@ -153,6 +153,10 @@
       }
     }
   },
+  "testimonials": {
+    "title": "What people say",
+    "opensNewTab": "opens in a new tab"
+  },
   "contact": {
     "title": "Get In Touch",
     "subtitle": "Have a project in mind, or a role I'd be a good fit for? Let's talk.",

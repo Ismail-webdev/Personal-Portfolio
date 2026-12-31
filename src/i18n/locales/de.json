@@ -153,6 +153,10 @@
       }
     }
   },
+  "testimonials": {
+    "title": "Was andere sagen",
+    "opensNewTab": "öffnet in einem neuen Tab"
+  },
   "contact": {
     "title": "Kontakt aufnehmen",
     "subtitle": "Haben Sie ein Projekt oder eine passende Stelle? Lassen Sie uns sprechen.",

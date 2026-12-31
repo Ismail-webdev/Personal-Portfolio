@@ -8,6 +8,7 @@ import Skills from "../sections/Skills";
 import Projects from "../sections/Projects";
 import CaseStudies from "../sections/CaseStudies";
 import Experience from "../sections/Experience";
+import Testimonials from "../sections/Testimonials";
 import Contact from "../sections/Contact";
 import { setPageMeta } from "../utils/pageMeta";
 
@@ -40,6 +41,7 @@ const Home = () => {
       <Projects />
       <CaseStudies />
       <Experience />
+      <Testimonials />
       <Contact />
     </>
   );
