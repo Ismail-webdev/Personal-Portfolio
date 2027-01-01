@@ -4,6 +4,7 @@ import { motion, useInView } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { ArrowRight } from "lucide-react";
 import { clientCaseStudies } from "../data/caseStudies";
+import CardFacts from "../components/CardFacts";
 
 const CaseStudies = () => {
   const { t, i18n } = useTranslation();
@@ -75,9 +76,15 @@ const CaseStudies = () => {
                       {study.title}
                     </Link>
                   </h3>
-                  <p className="mb-5 flex-1 leading-relaxed text-primary-300">
-                    {study.summary}
-                  </p>
+                  {/* Card text is English (like the case studies), so the labels are too */}
+                  <CardFacts
+                    className="mb-5 flex-1"
+                    items={[
+                      ["Problem", study.cardProblem],
+                      ["My role", `${study.role}, ${study.company}`],
+                      ["Result", study.cardResult],
+                    ]}
+                  />
                   <span
                     dir={i18n.resolvedLanguage === "ar" ? "rtl" : "ltr"}
                     lang={i18n.resolvedLanguage}

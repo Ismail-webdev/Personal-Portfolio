@@ -5,7 +5,7 @@
     "services": "Leistungen",
     "skills": "Fähigkeiten",
     "projects": "Projekte",
-    "caseStudies": "Fallstudien",
+    "caseStudies": "Kunden",
     "experience": "Erfahrung",
     "contact": "Kontakt",
     "changeLanguage": "Sprache ändern",
@@ -14,23 +14,23 @@
   },
   "hero": {
     "greeting": "Hallo, ich bin",
-    "name": "Ismail Ali",
-    "role": "Frontend-Entwickler · React & JavaScript",
-    "tagline": "Ich entwickle schnelle, barrierefreie React-Oberflächen – gestützt auf über 2 Jahre Erfahrung mit responsiven Kundenwebsites auf WordPress, Shopify und anderen Plattformen.",
-    "hireMe": "Engagieren Sie mich",
     "downloadCV": "Lebenslauf herunterladen",
-    "availability": "Punjab, Indien · Offen für Festanstellung (vor Ort/remote) & Freelance"
+    "location": "Aus Punjab, Indien",
+    "headline": "Frontend-Entwickler: React, JavaScript & WordPress",
+    "subline": "Ich baue schnelle, responsive Websites und Oberflächen.",
+    "viewWork": "Meine Arbeit ansehen",
+    "agencyButton": "Agentur? White-Label ansehen"
   },
   "about": {
     "about_me": "Über mich",
     "about_description": "Ich bin Frontend-Entwickler mit Fokus auf React und modernes JavaScript, mit über 2 Jahren Berufserfahrung und einem Master in Informationstechnologie. Ich habe mehr als 15 Kundenwebsites auf WordPress, Shopify, Squarespace und anderen Plattformen erstellt und verbessert.",
     "about_journey": "Im Oktober 2024 habe ich als Webdesigner bei Appiesoft Web Solutions angefangen und Figma-Designs sowie KI-generierte Designs in responsive Websites umgesetzt, vom ersten Entwurf bis zum Launch. Die Arbeit mit Kunden hat mir gezeigt, wie echte Websites gebaut, debuggt und gepflegt werden, und dass klare Kommunikation genauso wichtig ist wie Code.",
-    "about_current": "Seit Mai 2026 bin ich Web Developer bei SNM Web und dort der Hauptentwickler in einem kleinen Team. Neben der Kundenarbeit entwickle ich mit React: Dieses Portfolio ist eine React- und Vite-App in 5 Sprachen, und ich baue BoxOfficeBuddy neu auf, eine Film-App mit der TMDB-API. Ich bin offen für Festanstellungen vor Ort oder remote, für einen Umzug ins Ausland und für Freelance-Projekte.",
+    "about_current": "Seit Mai 2026 bin ich Web Developer bei SNM Web und dort der Hauptentwickler in einem kleinen Team. Neben der Kundenarbeit entwickle ich mit React: Dieses Portfolio ist eine React- und Vite-App in 5 Sprachen, und mit einem kleinen ehrenamtlichen Team habe ich SAFINA mitentwickelt, einen interaktiven Atlas.",
     "stats": {
       "education": "Ausbildung",
       "experience": "Erfahrung",
-      "goal": "Offen für",
-      "goalValue": "Festanstellung & Freelance",
+      "goal": "Standort",
+      "goalValue": "Punjab, Indien",
       "projects": "Kundenwebsites",
       "experienceValue": "2+ Jahre",
       "projectsValue": "15+"
@@ -102,15 +102,18 @@
     "learning": "Lerne ich"
   },
   "projects": {
-    "title": "Projekte",
-    "subtitle": "React-Projekte – von eigenen Builds bis zu live geschalteter Teamarbeit.",
+    "title": "React-Projekte",
+    "subtitle": "Von eigenen Builds bis zu live geschalteter Teamarbeit.",
     "viewCode": "Code",
     "viewDemo": "Demo",
     "items": {
       "project5": {
         "title": "SAFINA",
         "status": "Live · Ehrenamtliches Team",
-        "description": "Ein interaktiver Atlas der islamischen Geistesgeschichte Südasiens, gebaut mit einem kleinen ehrenamtlichen Team. Ich habe das erste Homepage-Design erstellt, das Saim zum grünen Design der Website weiterentwickelt hat. Danach habe ich unsere Arbeit für den Launch zusammengeführt, die interaktive Karte wiederhergestellt, die Seite auf Desktop- und Smartphone-Größen getestet und einen Ladefehler auf den schlafenden Server zurückgeführt."
+        "description": "Ein interaktiver Atlas der islamischen Geistesgeschichte Südasiens, gebaut mit einem kleinen ehrenamtlichen Team. Ich habe das erste Homepage-Design erstellt, das Saim zum grünen Design der Website weiterentwickelt hat. Danach habe ich unsere Arbeit für den Launch zusammengeführt, die interaktive Karte wiederhergestellt, die Seite auf Desktop- und Smartphone-Größen getestet und einen Ladefehler auf den schlafenden Server zurückgeführt.",
+        "problem": "Ein ehrenamtliches Team brauchte eine neue Website für einen interaktiven Atlas der islamischen Geistesgeschichte Südasiens.",
+        "role": "Frontend-Entwickler: erstes Homepage-Design, Zusammenführung für den Launch, Reparatur der interaktiven Karte, Tests und Fehlersuche.",
+        "result": "Live auf safinasa.com, funktioniert auf Desktop und Smartphone."
       },
       "project2": {
         "title": "BoxOfficeBuddy",
@@ -125,7 +128,10 @@
       "project4": {
         "title": "Persönliches Portfolio",
         "status": "Live",
-        "description": "Diese Website: entwickelt mit React, Tailwind CSS und Framer Motion, in fünf Sprachen verfügbar, mit einem Kontaktformular über eine Serverless-Funktion."
+        "description": "Diese Website: entwickelt mit React, Tailwind CSS und Framer Motion, in fünf Sprachen verfügbar, mit einem Kontaktformular über eine Serverless-Funktion.",
+        "problem": "Ich brauchte eine Website, die meine Arbeit Unternehmen, Agenturen und Arbeitgebern in verschiedenen Ländern zeigt und bei Google leicht zu finden ist.",
+        "role": "Designer und Entwickler (Soloprojekt).",
+        "result": "Lighthouse mobil: Performance 90, Barrierefreiheit 100, Best Practices 100, SEO 100. Live in 5 Sprachen."
       }
     },
     "caseStudy": "Fallstudie"
@@ -205,7 +211,7 @@
       "location": "Standort:",
       "locationtext": "Punjab, Indien (IST)",
       "status": "Status:",
-      "statustext": "Offen für Freelance- und Festanstellungen"
+      "statustext": "Antwort innerhalb von 24 Stunden, Mo–Sa"
     },
     "techHeading": "Tech-Stack",
     "techCategories": {
@@ -225,7 +231,7 @@
     "description": "Ismail Ali, Frontend-Entwickler (React) mit 2+ Jahren Erfahrung und 15+ Kundenwebsites. Offen für Festanstellung (vor Ort oder remote) und Freelance."
   },
   "caseStudies": {
-    "title": "Kunden-Fallstudien",
+    "title": "Kunden-Websites",
     "subtitle": "Echte Kundenprojekte aus meiner Agenturarbeit: das Problem, meine Lösung und das Ergebnis. Private Kunden sind anonymisiert.",
     "readMore": "Fallstudie lesen",
     "back": "Zurück zu den Fallstudien",
@@ -240,10 +246,15 @@
     "viewCode": "Code ansehen",
     "englishOnly": "Diese Fallstudie ist auf Englisch verfügbar.",
     "ctaTitle": "Haben Sie ein ähnliches Projekt?",
-    "ctaText": "Ich bin offen für Freelance-Projekte und Festanstellungen. Erzählen Sie mir, was Sie brauchen.",
+    "ctaText": "Erzählen Sie mir, was Sie brauchen, und ich melde mich mit den nächsten Schritten.",
     "ctaButton": "Kontakt aufnehmen",
     "next": "Nächste Fallstudie",
     "notFound": "Fallstudie nicht gefunden.",
     "home": "Zur Startseite"
+  },
+  "card": {
+    "problem": "Problem",
+    "role": "Meine Rolle",
+    "result": "Ergebnis"
   }
 }

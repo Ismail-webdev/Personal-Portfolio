@@ -28,7 +28,7 @@ export const WHITE_LABEL_FAQ = [
   },
   {
     q: "When are you available?",
-    a: "I'm based in India (IST, UTC+5:30) and currently work on agency projects in the evenings and at weekends (IST), which overlaps with UK mornings and Australian afternoons. I'm also open to a full-time role with the right agency.",
+    a: "I'm based in India (IST, UTC+5:30) and currently work on agency projects in the evenings and at weekends (IST), which overlaps with UK mornings and Australian afternoons.",
   },
 ];
 

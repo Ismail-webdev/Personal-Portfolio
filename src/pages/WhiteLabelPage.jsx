@@ -17,6 +17,8 @@ import {
 import { setPageMeta } from "../utils/pageMeta";
 import { getCaseStudy } from "../data/caseStudies";
 import { testimonials } from "../data/testimonials";
+import { EMAIL, WHATSAPP_URL } from "../data/contact";
+import ContactForm from "../components/ContactForm";
 import {
   WHITE_LABEL_URL,
   WHITE_LABEL_TITLE,
@@ -24,9 +26,8 @@ import {
   WHITE_LABEL_FAQ as FAQ,
 } from "../data/whiteLabelSeo";
 
-const EMAIL = "ismail@ismailali.dev";
 const EMAIL_HREF = `mailto:${EMAIL}?subject=${encodeURIComponent("White-label project")}`;
-const WHATSAPP_HREF = `https://wa.me/919066082786?text=${encodeURIComponent(
+const WHATSAPP_HREF = `${WHATSAPP_URL}?text=${encodeURIComponent(
   "Hi Ismail, I run an agency and I'd like to talk about white-label work.",
 )}`;
 
@@ -418,10 +419,17 @@ const WhiteLabelPage = () => {
                 Loom walkthrough with every delivery
               </li>
             </ul>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
+              <a
+                href="#trial-form"
+                className="btn-primary inline-flex items-center justify-center px-6 py-3"
+              >
+                Start with a small paid trial
+                <ArrowRight size={20} className="ms-2" aria-hidden="true" />
+              </a>
               <a
                 href={EMAIL_HREF}
-                className="btn-primary inline-flex items-center justify-center px-6 py-3"
+                className="btn-secondary inline-flex items-center justify-center px-6 py-3"
               >
                 <Mail size={20} className="me-2" aria-hidden="true" />
                 {EMAIL}
@@ -436,6 +444,24 @@ const WhiteLabelPage = () => {
                 WhatsApp
                 <span className="sr-only"> (opens WhatsApp)</span>
               </a>
+            </div>
+          </section>
+
+          <section id="trial-form" className="mt-12 scroll-mt-28">
+            <h2 className="mb-3 text-2xl md:text-3xl font-bold text-white">
+              Tell me about the task
+            </h2>
+            <p className="mb-6 text-primary-300">
+              Send the design or site link and what needs doing. I'll reply within 24 hours
+              (Mon–Sat) with a fixed price and delivery date.
+            </p>
+            <div className="rounded-2xl border border-primary-700 bg-primary-900/60 p-6 sm:p-8 shadow-xl">
+              <ContactForm
+                idPrefix="trial"
+                lang="en"
+                defaultSubject="Small paid trial (white-label)"
+                messagePlaceholder="The design or site link, what needs doing, and your deadline."
+              />
             </div>
           </section>
         </article>

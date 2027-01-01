@@ -4,6 +4,7 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
+import CardFacts from "../components/CardFacts";
 import {
   ExternalLink,
   Github,
@@ -22,11 +23,15 @@ const Projects = () => {
   // empty links are hidden, so no button points to "#".
   // TODO: add repo and live URLs when BoxOfficeBuddy and Explorer Guide are rebuilt.
   // Client work lives in the Case Studies section; this section shows React projects.
-  const projects = [5, 4, 2, 3].map((n) => ({
+  // BoxOfficeBuddy (2) and Explorer Guide (3) are hidden until their rebuilds are live:
+  // add them back to this list then, with problem/role/result text.
+  const projects = [5, 4].map((n) => ({
     id: `project${n}`,
     title: t(`projects.items.project${n}.title`),
     status: t(`projects.items.project${n}.status`),
-    description: t(`projects.items.project${n}.description`),
+    problem: t(`projects.items.project${n}.problem`),
+    role: t(`projects.items.project${n}.role`),
+    result: t(`projects.items.project${n}.result`),
   }));
   const details = {
     project5: {
@@ -143,9 +148,14 @@ const Projects = () => {
                   <h3 className="text-xl font-bold text-white mb-3">
                     {project.title}
                   </h3>
-                  <p className="flex-1 text-primary-300 mb-4 leading-relaxed">
-                    {project.description}
-                  </p>
+                  <CardFacts
+                    className="flex-1 mb-5"
+                    items={[
+                      [t("card.problem"), project.problem],
+                      [t("card.role"), project.role],
+                      [t("card.result"), project.result],
+                    ]}
+                  />
 
                   {/* Technologies */}
                   <div className="flex flex-wrap gap-2 mb-4">

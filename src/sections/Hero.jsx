@@ -1,7 +1,15 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
+import { Link } from "react-router-dom";
+import {
+  ArrowDown,
+  Briefcase,
+  Download,
+  Github,
+  Linkedin,
+  Mail,
+} from "lucide-react";
 
 // TODO: put your CV in /public (e.g. /public/Ismail-Ali-CV.pdf) and set the path here.
 // While this is empty, the Download CV button stays hidden.
@@ -75,7 +83,7 @@ const Hero = () => {
           animate="visible"
           className="text-center max-w-4xl mx-auto pt-32 pb-24 px-5"
         >
-          {/* Availability pill */}
+          {/* Location pill (full-time availability is mentioned once, in Contact) */}
           <motion.p
             variants={itemVariants}
             className="inline-flex items-center gap-2 rounded-full border border-primary-700 bg-primary-800/70 px-4 py-1.5 text-sm text-primary-300 mb-8"
@@ -84,67 +92,61 @@ const Hero = () => {
               <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-60 motion-safe:animate-ping" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-green-400" />
             </span>
-            {t("hero.availability")}
+            {t("hero.location")}
           </motion.p>
 
           <motion.p
             variants={textVariants}
-            className="text-accent-400 font-medium text-lg mb-3"
+            className="text-accent-400 font-medium text-lg mb-4"
           >
-            {t("hero.greeting")}
+            {t("hero.greeting")} Ismail Ali
           </motion.p>
 
           <motion.h1
             variants={textVariants}
-            className="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-5"
+            className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-tight mb-6"
           >
-            Ismail Ali
+            {t("hero.headline")}
           </motion.h1>
-
-          <motion.p
-            variants={textVariants}
-            className="text-xl sm:text-2xl md:text-3xl font-medium bg-gradient-to-r from-accent-300 to-primary-200 bg-clip-text text-transparent mb-6"
-          >
-            {t("hero.role")}
-          </motion.p>
 
           <motion.p
             variants={textVariants}
             className="text-lg md:text-xl text-primary-300 max-w-2xl mx-auto leading-relaxed mb-10"
           >
-            {t("hero.tagline")}
+            {t("hero.subline")}
           </motion.p>
 
-          {/* CTAs */}
+          {/* CTAs: developers and recruiters go to the work, agencies to /white-label */}
           <motion.div
             variants={itemVariants}
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-14"
+            className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-5"
           >
             <a
-              href="#contact"
+              href="#projects"
               className="btn-primary text-lg px-8 py-4 w-full sm:w-auto inline-flex items-center justify-center"
             >
-              <Mail className="me-2" size={20} aria-hidden="true" />
-              {t("hero.hireMe")}
+              {t("hero.viewWork")}
+              <ArrowDown className="ms-2" size={20} aria-hidden="true" />
             </a>
-            {CV_URL ? (
-              <a
-                href={CV_URL}
-                download
-                className="btn-secondary text-lg px-8 py-4 w-full sm:w-auto inline-flex items-center justify-center"
-              >
-                <Download className="me-2" size={20} aria-hidden="true" />
-                {t("hero.downloadCV")}
-              </a>
-            ) : (
-              <a
-                href="#projects"
-                className="btn-secondary text-lg px-8 py-4 w-full sm:w-auto inline-flex items-center justify-center"
-              >
-                {t("projects.title")}
-              </a>
-            )}
+            <Link
+              to="/white-label"
+              className="btn-secondary text-lg px-8 py-4 w-full sm:w-auto inline-flex items-center justify-center"
+            >
+              <Briefcase className="me-2" size={20} aria-hidden="true" />
+              {t("hero.agencyButton")}
+            </Link>
           </motion.div>
+
+          <motion.p variants={itemVariants} className="mb-14">
+            <a
+              href={CV_URL}
+              download
+              className="inline-flex items-center gap-2 text-sm font-medium text-primary-300 underline decoration-primary-600 underline-offset-4 hover:text-accent-300"
+            >
+              <Download size={16} aria-hidden="true" />
+              {t("hero.downloadCV")}
+            </a>
+          </motion.p>
 
           {/* Credibility strip: real numbers only */}
           <motion.dl

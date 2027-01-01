@@ -5,6 +5,11 @@
 export const caseStudies = [
   {
     slug: "wordpress-speed-optimization",
+    // Short versions of client/result below, for the homepage card
+    cardProblem:
+      "A WordPress business site loaded slowly on mobile, hurting the user experience and search rankings.",
+    cardResult:
+      "Mobile PageSpeed 64 → 92, with the design, content and functionality unchanged.",
     kind: "client",
     title: "WordPress Speed Optimization",
     category: "WordPress · Performance",
@@ -48,6 +53,11 @@ export const caseStudies = [
   },
   {
     slug: "queensland-landscaping-website",
+    // Short versions of client/result below, for the homepage card
+    cardProblem:
+      "A Queensland landscaping business needed a faster site (72 on mobile) that works well on every screen.",
+    cardResult:
+      "Mobile PageSpeed 72 → 92, fully responsive, with dedicated pages for key services.",
     kind: "client",
     title: "Queensland Landscaping Website",
     category: "Duda · Performance",
@@ -90,6 +100,11 @@ export const caseStudies = [
   },
   {
     slug: "law-firm-google-ads-landing-pages",
+    // Short versions of client/result below, for the homepage card
+    cardProblem:
+      "A law firm's Google Ads clicks needed landing pages that turn visitors into consultation requests.",
+    cardResult:
+      "The client reported more leads than with their previous landing pages, plus reusable templates for new practice areas.",
     kind: "client",
     title: "Law Firm Google Ads Landing Pages",
     category: "WordPress · Lead Generation",
@@ -133,6 +148,11 @@ export const caseStudies = [
   },
   {
     slug: "dental-saas-landing-page",
+    // Short versions of client/result below, for the homepage card
+    cardProblem:
+      "A dental SaaS needed one page that explains many features without overwhelming busy practice owners.",
+    cardResult:
+      "A live, fully responsive page matching the approved Figma design, with a clear path to the free trial.",
     kind: "client",
     title: "Dental SaaS Landing Page",
     category: "WordPress · Elementor",
@@ -176,6 +196,11 @@ export const caseStudies = [
   },
   {
     slug: "education-consulting-website-redesign",
+    // Short versions of client/result below, for the homepage card
+    cardProblem:
+      "An education consultancy's live WordPress site needed a cleaner, more consistent look, without starting over.",
+    cardResult:
+      "A cleaner, consistent, fully responsive site the client can still manage on their own.",
     kind: "client",
     title: "Education Consulting Website Redesign",
     category: "WordPress · Redesign",

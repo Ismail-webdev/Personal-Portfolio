@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useSectionNav } from "../utils/useSectionNav";
+import { WHATSAPP_DISPLAY, WHATSAPP_URL } from "../data/contact";
 
 const Footer = () => {
   const { t } = useTranslation();
@@ -146,6 +147,18 @@ const Footer = () => {
                     target="_blank"
                   >
                     ismail@ismailali.dev
+                  </a>
+                </p>
+                <p className="text-primary-300">
+                  <span className="font-medium">WhatsApp:</span>{" "}
+                  <a
+                    href={WHATSAPP_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    dir="ltr"
+                    className="hover:text-accent-300"
+                  >
+                    {WHATSAPP_DISPLAY}
                   </a>
                 </p>
                 <p className="text-primary-300">

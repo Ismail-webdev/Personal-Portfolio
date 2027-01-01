@@ -5,7 +5,7 @@
     "services": "Services",
     "skills": "Skills",
     "projects": "Projects",
-    "caseStudies": "Case Studies",
+    "caseStudies": "Client work",
     "experience": "Experience",
     "contact": "Contact",
     "changeLanguage": "Change language",
@@ -14,23 +14,23 @@
   },
   "hero": {
     "greeting": "Hello, I'm",
-    "name": "Ismail Ali",
-    "role": "Frontend Developer · React & JavaScript",
-    "tagline": "I build fast, accessible React interfaces, backed by 2+ years of shipping responsive client websites on WordPress, Shopify and other platforms.",
-    "hireMe": "Hire Me",
     "downloadCV": "Download CV",
-    "availability": "Punjab, India · Open to full-time (onsite or remote) & freelance work"
+    "location": "Based in Punjab, India",
+    "headline": "Frontend Developer: React, JavaScript & WordPress",
+    "subline": "I build fast, responsive websites and interfaces.",
+    "viewWork": "View my work",
+    "agencyButton": "Agency? See white-label"
   },
   "about": {
     "about_me": "About Me",
     "about_description": "I'm a frontend developer focused on React and modern JavaScript, with 2+ years of professional experience and a Master's degree in Information Technology. I've built and improved 15+ client websites across WordPress, Shopify, Squarespace and other platforms.",
     "about_journey": "I started as a Web Designer at Appiesoft Web Solutions in October 2024, turning Figma and AI-generated designs into responsive websites, from first build to launch. Client work taught me how real websites are built, debugged and maintained, and that clear communication matters as much as code.",
-    "about_current": "Since May 2026 I've been a Web Developer at SNM Web, where I'm the primary developer on a small team. Outside client work, I build with React: this portfolio is a React and Vite app in 5 languages, and I'm rebuilding BoxOfficeBuddy, a movie app using the TMDB API. I'm open to full-time roles, onsite or remote, to relocating abroad, and to freelance projects.",
+    "about_current": "Since May 2026 I've been a Web Developer at SNM Web, where I'm the primary developer on a small team. Outside client work, I build with React: this portfolio is a React and Vite app in 5 languages, and I helped build SAFINA, an interactive atlas, with a small volunteer team.",
     "stats": {
       "education": "Education",
       "experience": "Experience",
-      "goal": "Open to",
-      "goalValue": "Full-time & freelance",
+      "goal": "Based in",
+      "goalValue": "Punjab, India",
       "projects": "Client websites",
       "experienceValue": "2+ years",
       "projectsValue": "15+"
@@ -102,15 +102,18 @@
     "learning": "Learning"
   },
   "projects": {
-    "title": "Projects",
-    "subtitle": "React projects, from my own builds to live team work.",
+    "title": "React projects",
+    "subtitle": "From my own builds to live team work.",
     "viewCode": "Code",
     "viewDemo": "Demo",
     "items": {
       "project5": {
         "title": "SAFINA",
         "status": "Live · Volunteer team",
-        "description": "An interactive atlas of South Asian Islamic intellectual history, built with a small volunteer team. I created the first homepage design, which Saim developed into the site's green design. I then brought our work together for launch, restored the interactive map, tested it on desktop and phone sizes, and traced a loading error to the server going to sleep."
+        "description": "An interactive atlas of South Asian Islamic intellectual history, built with a small volunteer team. I created the first homepage design, which Saim developed into the site's green design. I then brought our work together for launch, restored the interactive map, tested it on desktop and phone sizes, and traced a loading error to the server going to sleep.",
+        "problem": "A volunteer team needed a new website for an interactive atlas of South Asian Islamic intellectual history.",
+        "role": "Frontend developer: first homepage design, launch integration, interactive map fix, testing and debugging.",
+        "result": "Launched at safinasa.com, working on desktop and phone."
       },
       "project2": {
         "title": "BoxOfficeBuddy",
@@ -125,7 +128,10 @@
       "project4": {
         "title": "Personal Portfolio",
         "status": "Live",
-        "description": "This website: built with React, Tailwind CSS and Framer Motion, available in five languages, with a contact form powered by a serverless function."
+        "description": "This website: built with React, Tailwind CSS and Framer Motion, available in five languages, with a contact form powered by a serverless function.",
+        "problem": "I needed one site that presents my work to businesses, agencies and employers in different countries, and is easy to find on Google.",
+        "role": "Designer and developer (solo project).",
+        "result": "Lighthouse mobile: Performance 90, Accessibility 100, Best Practices 100, SEO 100. Live in 5 languages."
       }
     },
     "caseStudy": "Case study"
@@ -205,7 +211,7 @@
       "location": "Location:",
       "locationtext": "Punjab, India (IST)",
       "status": "Status:",
-      "statustext": "Open to freelance & full-time roles"
+      "statustext": "Replies within 24 hours, Mon–Sat"
     },
     "techHeading": "Tech Stack",
     "techCategories": {
@@ -225,7 +231,7 @@
     "description": "Ismail Ali, frontend developer (React) with 2+ years of experience and 15+ client websites. Open to full-time roles (onsite or remote) and freelance work."
   },
   "caseStudies": {
-    "title": "Client Case Studies",
+    "title": "Client websites",
     "subtitle": "Real client work from my agency roles: the problem, what I did and the result. Private clients are anonymised.",
     "readMore": "Read case study",
     "back": "Back to case studies",
@@ -240,10 +246,15 @@
     "viewCode": "View code",
     "englishOnly": "This case study is available in English.",
     "ctaTitle": "Have a similar project?",
-    "ctaText": "I'm open to freelance work and full-time roles. Tell me what you need.",
+    "ctaText": "Tell me what you need, and I'll reply with the next steps.",
     "ctaButton": "Get in touch",
     "next": "Next case study",
     "notFound": "Case study not found.",
     "home": "Back to home"
+  },
+  "card": {
+    "problem": "Problem",
+    "role": "My role",
+    "result": "Result"
   }
 }
